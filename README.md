@@ -34,12 +34,14 @@ Then open http://localhost:8000.
 To take a new snapshot yourself, move `raw/` away first (the script refuses to mix two snapshots), then:
 
 ```bash
-python3 snapshot.py && python3 snapshot.py --add-all "every token" && python3 analyse_all.py
+python3 snapshot.py && python3 snapshot.py --add-all "every token"
+python3 snapshot.py --add-programs program_addresses_looked_up.txt "owning programs" && python3 analyse_all.py
 ```
 
 The first command reads the token list, every supply and the holder lists of the first 10 tokens (about 3 minutes);
 `--add-all` reads every other holder list (about 30 minutes on the public node `api.mainnet-beta.solana.com`;
-`SOLANA_RPC=https://...` uses another node). A new snapshot gives slightly different numbers, because holders keep
+`SOLANA_RPC=https://...` uses another node); `--add-programs` reads which program owns each large owner account, which
+is how pools and lending markets are found (seconds). A new snapshot gives slightly different numbers, because holders keep
 trading, and new large owners have to be named in `labels.csv` or `programs.csv` (see `data/all/owners_large.csv`).
 
 ## The pipeline
