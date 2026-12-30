@@ -1,5 +1,25 @@
 # Part 2A — Scope (agreed after grilling, 30 Dec 2026)
 
+## Update after Federica's review (30 Dec 2026, evening): all tokens, top 100
+
+The first pass below analysed 5 tokens and never checked how much of the market they were. The review changed it:
+
+- **All tokens read.** Every holder list of all 1,532 tokens with a supply (recorded top-ups, see README).
+- **Shared wallet left out.** One wallet outside the issuer's list holds part of every token and nearly all of most of
+  them ($5.6B of the $6.2B "circulating value"). It is not labelled a market maker: who controls it is not known. Every
+  number was computed both ways; Federica chose to leave it out, like the issuer's wallets, so the question is about
+  "the xStocks the public holds". Counted in, DeFi would be 6.1% instead of 10.2%.
+- **Top 100 tokens.** The analysis covers the 100 tokens with the most public value (96.9% of it, all but $2k of DeFi).
+- **US dollars to add tokens together.** The indicative price, before used only to rank, now also adds tokens up;
+  a single token's shares still use raw amounts.
+- **Owners named down to 0.1% of public value** ($597k), across all tokens, with pools and lending markets also
+  recognised by the program that owns their account (`programs.csv`).
+- **Page.** A short answer under the question, "How we got there" in five steps, then three charts: share by type of
+  holder (all 100 tokens), the 10 tokens with the most DeFi value plus the other 90, and the DeFi venues ranked.
+  No Limits or Conclusion section: the short answer replaces the conclusion.
+
+The rest of this file is the first pass, kept as it was.
+
 ## Question
 **What do people do with xStocks on Solana: how much of the circulating supply sits in DeFi (DEX pools and lending), and how concentrated is that DeFi use across venues?**
 

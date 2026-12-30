@@ -10,7 +10,7 @@
     --page: #f9f9f9; --surface-1: #ffffff;
     --text-primary: #191919; --text-secondary: #666666;
     --grid: #e7e7e7; --border: rgba(11,11,11,0.10);
-    --c-dex: #257de0; --c-lend: #00b894; --c-prog: #b3b3b3; --c-cex: #f47230; --c-iss: #6a4ce2; --c-wal: #f2a600;
+    --c-dex: #257de0; --c-lend: #00b894; --c-prog: #b3b3b3; --c-cex: #f47230; --c-iss: #6a4ce2; --c-other: #6a4ce2; --c-wal: #f2a600;
     --on-fill: #ffffff; --on-light: #0b0b0b;
   }
   @media (prefers-color-scheme: dark) {
@@ -19,7 +19,7 @@
       --page: #0b0b0b; --surface-1: #191919;
       --text-primary: #efefef; --text-secondary: #9c9c9c;
       --grid: #303030; --border: rgba(255,255,255,0.10);
-      --c-dex: #338ced; --c-lend: #00a888; --c-prog: #5e5e5e; --c-cex: #e76624; --c-iss: #9887ef; --c-wal: #d28e05;
+      --c-dex: #338ced; --c-lend: #00a888; --c-prog: #5e5e5e; --c-cex: #e76624; --c-iss: #9887ef; --c-other: #9887ef; --c-wal: #d28e05;
     }
   }
   * { box-sizing: border-box; }
@@ -78,233 +78,239 @@
   code { font-size: 13px; }
   .scroll { overflow-x: auto; }
 
+  .answer { border: 2px solid var(--text-primary); font-size: 16px; }
+  .answer p { margin: 0; } .answer p + p { margin-top: 10px; }
+  .steps { margin: 0; padding-left: 22px; } .steps li { margin: 6px 0; } .steps .src { color: var(--text-secondary); font-size: 13px; }
+  .note { font-size: 13px; margin: 12px 0 0; }
+  .cols { position: relative; height: 260px; margin: 22px 0 0 36px; }
+  .cols .grid { position: absolute; left: 0; right: 0; border-top: 1px solid var(--grid); }
+  .cols .grid span { position: absolute; left: -36px; top: -8px; font-size: 12px; color: var(--text-secondary); width: 30px; text-align: right; }
+  .cols .plot { position: absolute; inset: 0; display: flex; align-items: flex-end; gap: 14px; padding: 0 6px; }
+  .col { flex: 1; position: relative; height: 100%; }
+  .col .val { position: absolute; left: 0; right: 0; font-size: 13px; font-weight: 600; text-align: center; line-height: 1.2; margin-bottom: 4px; }
+  .col .val small { display: block; font-weight: 400; color: var(--text-secondary); font-size: 12px; }
+  .col .colbar { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 72px; border-radius: 4px 4px 0 0; min-height: 2px; }
+  .colnames { display: flex; gap: 14px; padding: 6px 6px 0; margin-left: 36px; border-top: 1px solid var(--text-secondary); }
+  .colnames span { flex: 1; min-width: 0; text-align: center; font-size: 12px; color: var(--text-secondary); line-height: 1.25; }
+  .col { min-width: 0; }
+  @media (max-width: 600px) {
+    .cols .plot, .colnames { gap: 4px; padding: 0 2px; }
+    .col .val { font-size: 11px; } .col .val small { font-size: 10px; }
+    .colnames span { font-size: 10px; hyphens: auto; -webkit-hyphens: auto; }
+    main .row.wide { grid-template-columns: 120px 1fr; }
+    .row.wide > div:first-child { font-size: 12px !important; }
+    .vbar .v { font-size: 12px; } .vbar .v small { display: block; margin-left: 0; }
+    .legendbox { grid-template-columns: 1fr; } .legendbox dd { margin-bottom: 6px; }
+  }
+  .row.wide { grid-template-columns: 250px 1fr; }
+  .vbar { display: flex; align-items: center; gap: 8px; }
+  .vbar .fill { height: 22px; border-radius: 0 4px 4px 0; min-width: 2px; cursor: default; }
+  .vbar .v { font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .vbar .v small { font-weight: 400; color: var(--text-secondary); margin-left: 4px; }
+  .sep { border-top: 1px solid var(--grid); margin: 12px 0 10px; }
+
 </style>
 </head>
 <body class="viz-root">
 <main>
   <h1>What do people do with xStocks on Solana?</h1>
-  <p class="sub">How much of the circulating supply sits in DeFi (DEX pools and lending), and how concentrated is that
-    DeFi use across venues?</p>
+  <p class="sub">How much of the xStocks the public holds sits in DeFi (DEX pools and lending), and how concentrated is
+    that DeFi use across venues?</p>
 
+  <div class="card answer" id="answer">
+    <p><strong>About a tenth, and in very few places.</strong> Of the <b data-k="public"></b> of xStocks the public holds on
+      Solana, <b data-k="defi"></b> (<b data-k="defipct"></b>) sits in DeFi, two thirds of it in lending markets, usually as
+      collateral to borrow against. Four venues hold <span data-k="top4"></span> of it, and five tokens about three quarters,
+      led by SPYx, the S&amp;P 500 token. The rest stays in wallets (<span data-k="wal"></span>) and on exchanges
+      (<span data-k="cex"></span>).</p>
+    <p><strong>For Securitize</strong>, the demand to use tokenized stocks in DeFi is real but narrow: people want to borrow
+      against a few well-known tokens, an index fund first. For Securitize Stocks, which is KYC-gated, a first step would be
+      one or two permissioned lending markets for an index product, not open trading pools.</p>
+  </div>
+
+  <h2>Why it matters</h2>
   <div class="card question">
-    <strong>Objective.</strong> Securitize Stocks launched on Solana in October 2026 as a KYC-gated token, while xStocks can
-    move freely into DeFi. What xStocks holders actually do with their tokens shows how much demand there is for using
-    tokenized stocks in DeFi.
+    Securitize Stocks launched on Solana in October 2026 as a KYC-gated token, while xStocks can move freely into DeFi.
+    What xStocks holders do with their tokens shows how much demand there is to use tokenized stocks in DeFi.
   </div>
 
-  <h2>Which tokens, and why</h2>
-  <p class="muted" style="margin:0 0 10px">From every xStocks token on Solana, we kept the 10 worth the most in circulation,
-    then analysed the 5 held by the most people.</p>
-  <div class="card scroll">
-    <div class="funnel" id="funnel"></div>
-    <table id="pick"></table>
-    <p class="muted" style="font-size:13px;margin:10px 0 0">Circulating value = circulating supply × xStocks' indicative price,
-      the only off-chain number, used only to rank. Holders = owner addresses outside the issuer.
-      Full ranking of every mint: <a href="data/ranking.csv">ranking.csv</a>.</p>
-  </div>
-
-  <h2>Where the supply sits</h2>
+  <h2>How we got there</h2>
   <div class="card">
-    <div class="toggle" role="group" aria-label="Denominator">
-      <button id="bTotal" aria-pressed="false">Total Solana supply</button>
-      <button id="bCirc" aria-pressed="true">Circulating supply (without the issuer)</button>
-    </div>
+    <ol class="steps">
+      <li><strong>Read every holder of every xStocks token on Solana</strong> straight from the chain: all
+        <span data-k="ntok"></span> tokens with a supply. For each one, the balances add up exactly to its supply.
+        <span class="src">(<a href="raw/manifest.json">raw/manifest.json</a>)</span></li>
+      <li><strong>Kept what the public holds.</strong> Of <span data-k="supply"></span> of supply, the issuer's own wallets hold
+        <span data-k="iss"></span> and one shared wallet <span data-k="shared"></span> (see below), which leaves
+        <span data-k="publicall"></span>. <span class="src">(<a href="data/all/summary.json">summary.json</a>)</span></li>
+      <li><strong>Kept the 100 tokens with the most public value:</strong> <span data-k="public"></span>, that is
+        <span data-k="top100share"></span> of it and all but a few thousand dollars of the DeFi.
+        <span class="src">(<a href="data/all/tokens.csv">tokens.csv</a>)</span></li>
+      <li><strong>Named every owner holding <span data-k="thr"></span> or more</strong> (0.1% of the public value): pools and
+        lending markets by the program that owns them, exchanges by their Solscan name, one source per name. The
+        <span data-k="checked"></span> largest wallets with no name were checked by hand on Solscan and stay wallets.
+        <span class="src">(<a href="data/all/owners_large.csv">owners_large.csv</a>, <a href="labels.csv">labels.csv</a>,
+        <a href="programs.csv">programs.csv</a>, <a href="owner_checks.csv">owner_checks.csv</a>)</span></li>
+      <li><strong>Added up by type of holder</strong> (charts 1 and 2), then split the DeFi part by venue (chart 3).
+        <span class="src">(<a href="data/all/categories.csv">categories.csv</a>,
+        <a href="data/all/venues.csv">venues.csv</a>)</span></li>
+    </ol>
+  </div>
+
+  <h2>1. Almost nine tenths of the public's xStocks sit in wallets and on exchanges</h2>
+  <div class="card">
+    <div class="cols" id="cols" role="list" aria-label="Share of the public's xStocks by type of holder"></div>
+    <div class="colnames" id="colnames"></div>
+    <p class="muted note">Each bar is a share of the <span data-k="public"></span> the public holds in the 100 tokens, in US
+      dollars (token amount × xStocks' indicative price, which is only needed to add different tokens together).</p>
+  </div>
+
+  <h2>2. How much goes into DeFi depends on the token, SPYx most of all</h2>
+  <div class="card">
     <div class="legend" id="legend"></div>
-    <div id="chart" role="list" aria-label="Share of each token's supply by venue type"></div>
+    <div id="chart" role="list" aria-label="Where the public's holdings of each token sit"></div>
     <div class="axis"><span></span><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
-    <p class="muted" style="font-size:13px;margin:12px 0 0" id="chartnote"></p>
+    <p class="muted note">The 10 tokens with the most DeFi value (<span data-k="c2share"></span> of it), one by one, then the
+      other 90 together. Each bar is 100% of what the public holds in that token; for a single token this uses token
+      amounts, so prices don't change it. Hover a segment for its %. Every token: <a href="data/all/tokens.csv">tokens.csv</a>.</p>
   </div>
 
-  <h2>How concentrated is the DeFi use?</h2>
+  <h2>3. Four venues hold <span data-k="top4"></span> of the DeFi use</h2>
   <div class="card">
-    <div class="legend" id="vlegend"></div>
-    <div id="vchart" role="list" aria-label="Each token's DeFi supply split by venue"></div>
-    <p class="muted" style="font-size:13px;margin:12px 0 0">Each bar is 100% of the token's DeFi supply (DEX pools + lending);
-      one segment per venue, largest first (hover for its name). Very small segments are drawn a little wider so their % fits.
-      Concentration by venue, not by people: one pool or lending market holds the tokens of many users.
-      Every venue with its address and source: <a href="data/venues.csv">venues.csv</a>, <a href="labels.csv">labels.csv</a>.</p>
+    <div class="legend"><span><i style="background:var(--c-lend)"></i>Lending market</span><span><i style="background:var(--c-dex)"></i>DEX pool</span></div>
+    <div id="vchart" role="list" aria-label="DeFi venues by share of the xStocks in DeFi"></div>
+    <p class="muted note">Share of the <span data-k="defi"></span> in DeFi. Kamino's two markets together hold
+      <span data-k="kamino"></span>. "Raydium (second vault authority)" is the Raydium pools whose tokens are held by a second
+      Raydium-owned account. Exponent, a yield protocol (<span data-k="other"></span>), is not counted as DeFi here.
+      Every venue with its address and source: <a href="data/all/venues.csv">venues.csv</a>,
+      <a href="labels.csv">labels.csv</a>, <a href="programs.csv">programs.csv</a>.</p>
   </div>
 
   <h2>How to read these numbers</h2>
   <div class="card">
     <dl class="legendbox">
       <dt>Holder</dt><dd>an owner address with a balance (a wallet, or a program address such as a pool). Not a person.</dd>
-      <dt>Circulating supply</dt><dd><span class="formula">circulating = Solana supply − issuer wallets</span>
-        (wallets listed by xStocks). All % on this page use it unless the toggle says otherwise.</dd>
+      <dt>What the public holds</dt><dd><span class="formula">public = Solana supply − issuer wallets − shared wallet</span>
+        (issuer wallets as listed by xStocks). All % on this page use it.</dd>
+      <dt>Shared wallet</dt><dd>one wallet, outside the issuer's list, that holds part of every xStocks token and nearly all of
+        most of them. It has no public name, so who controls it is not known; it is left out like the issuer's wallets.
+        Counted in, DeFi would be <span data-k="defiA"></span> of the 100 tokens.</dd>
       <dt>DeFi</dt><dd><span class="formula">DeFi = DEX pools + lending markets</span></dd>
-      <dt>Unnamed program address</dt><dd>a program we could not name; not counted as DeFi.</dd>
-      <dt>Individual wallets</dt><dd>every other wallet: not a named exchange, DeFi venue or the issuer.</dd>
+      <dt>Other DeFi</dt><dd>Exponent, a yield protocol: not a DEX pool or lending market, so not counted as DeFi.</dd>
+      <dt>Unnamed program</dt><dd>a program address we could not name; not counted as DeFi.</dd>
+      <dt>Wallets</dt><dd>every other wallet: not a named exchange, DeFi venue, the issuer or the shared wallet.</dd>
     </dl>
-  </div>
-
-  <h2>Conclusion</h2>
-  <div class="card" id="conclusion">
-    <p style="margin:0"><strong>Most xStocks holders just hold.</strong> Less than 10% of NVDAx, TSLAx and GOOGLx in circulation
-      is in DeFi, and less than 1% of SPCXx. SPYx, the S&amp;P 500 token, is the exception, with almost a third (31.5%) in DeFi.
-      The rest stays on exchanges (14–47%, with Kraken alone holding 10–36%) and in wallets (about half of every token).</p>
-    <p style="margin:10px 0 0">When people do use DeFi, <strong>they lend rather than trade</strong>: 54–91% of the DeFi supply
-      sits in lending markets, usually as collateral to borrow against, while trading pools hold only 0.9–4.4% of each token.
-      And <strong>a few venues hold almost all of it</strong>: three protocols (Kamino, Jupiter Lend and Raydium, plus Orca for
-      GOOGLx), with a single venue holding 43–54% of each token's DeFi supply (Kamino for NVDAx, TSLAx and GOOGLx, Jupiter Lend
-      for SPYx). SPCXx has no lending market at all.</p>
-    <p style="margin:10px 0 0"><strong>For Securitize</strong>, this means the demand to use tokenized stocks in DeFi is real but
-      narrow: people want to borrow against a few well-known tokens, an index fund first. For Securitize Stocks, which is
-      KYC-gated, the first step would be one or two permissioned lending markets for an index product, not open trading pools.</p>
   </div>
 
   <h2>Where each number comes from</h2>
   <div class="card">
     <ul>
-      <li><strong>Token list and issuer wallets:</strong> xStocks' official API
-        (<code>/public/assets</code>, <code>/public/system/wallets</code>). Every listed mint was also checked on-chain to have
-        the same token program, extensions and issuer power addresses as SPYx (<span id="samectl"></span> mints).</li>
-      <li><strong>Which tokens:</strong> the 10 largest by circulating value on Solana (on-chain supply minus issuer holdings,
-        × the issuer's indicative price, the only off-chain input), then the 5 with the most owner addresses outside the issuer
-        (<a href="data/ranking.csv">ranking.csv</a>, <a href="data/tokens.csv">tokens.csv</a>).</li>
-      <li><strong>Holdings:</strong> every token account of each token, read with <code>getProgramAccounts</code> from the public node
-        <code>api.mainnet-beta.solana.com</code>. For every token the balances add up exactly to the on-chain supply.</li>
-      <li><strong>Venue names:</strong> every owner holding 0.5% or more of a token is named, with a source per name
-        (<a href="labels.csv">labels.csv</a>, <a href="data/owners_large.csv">owners_large.csv</a>), each checked by hand on
-        Solscan on 30 Dec 2026. Large plain wallets with no public name were checked too and stay "Individual wallets"
-        (<a href="wallet_checks.csv">wallet_checks.csv</a>).</li>
-      <li><strong>Cross-check:</strong> each token's supply matches Solscan to the cent, and Solscan's holder count matches our
-        count of token accounts with a balance within 0.05%, read about 10 minutes later
-        (<a href="solscan_tokens.csv">solscan_tokens.csv</a>, <a href="data/solscan_comparison.csv">solscan_comparison.csv</a>).</li>
+      <li><strong>Token list and issuer wallets:</strong> xStocks' official API (<code>/public/assets</code>,
+        <code>/public/system/wallets</code>).</li>
+      <li><strong>Holdings:</strong> every token account of every token, read with <code>getProgramAccounts</code> from the
+        public node <code>api.mainnet-beta.solana.com</code>. For every token the balances add up exactly to the on-chain supply.</li>
+      <li><strong>Prices:</strong> xStocks' indicative price per token, the only off-chain number, used only to add tokens
+        together and rank them.</li>
+      <li><strong>Names:</strong> one source per name (<a href="labels.csv">labels.csv</a>, <a href="programs.csv">programs.csv</a>),
+        checked by hand on Solscan on 30 Dec 2026. Wallets with no public name are listed by an id, not their address
+        (<a href="owner_checks.csv">owner_checks.csv</a>); the addresses stay in the raw files.</li>
+      <li><strong>Cross-check:</strong> for the five tokens read first, each supply matches Solscan to the cent and the holder
+        count within 0.05% (<a href="data/solscan_comparison.csv">solscan_comparison.csv</a>).</li>
       <li><strong>Traceability:</strong> every response from the node and the API is saved unchanged with its SHA-256 in
         <a href="raw/manifest.json">raw/manifest.json</a>; <code>verify.py</code> re-checks the hashes and rebuilds every number
         offline. See the README for how to check it yourself.</li>
     </ul>
   </div>
 
-  <h2>Limits</h2>
-  <div class="card">
-    <ul>
-      <li>One snapshot, one chain. xStocks also exist on other chains; a trend over time would need historical data.</li>
-      <li>DeFi positions held by owners below 0.5% of a token are named only if already known; others count as
-        unnamed program addresses (grey) or wallets.</li>
-      <li>Exchanges and custodians hold tokens for many customers; we cannot see what those customers do.</li>
-      <li>Some large wallets have no public name: one wallet holds 6.6–12.4% of the circulating supply of all five
-        tokens, and another holds 26.8% of NVDAx. They may be institutions, but with no source they count as wallets.
-        Unnamed wallets are listed by rank only (<a href="wallet_checks.csv">wallet_checks.csv</a>); their addresses stay in the raw files.</li>
-      <li>The five tokens were read one after another, within <span id="gap"></span> Solana slots (<span id="gapmin"></span>).
-        One token of the top 10, JAAAx, was read about 13 minutes later in a recorded top-up (see the README); it only decides the cut
-        and is not among the five.</li>
-    </ul>
-  </div>
-
-  <p class="muted" style="font-size:13px;margin-top:28px">Snapshot of every holder: <span id="when"></span>, Solana slots
-    <span id="slots"></span>, read directly from the Solana blockchain. Part 2A of the Securitize Product Intern take-home.
-    Next step: the same analysis on other chains and other tokenized-stock issuers.</p>
+  <p class="muted" style="font-size:13px;margin-top:28px">Snapshot of every holder: 30 Dec 2026, 13:40–19:50 UTC, Solana slots
+    <span id="slots"></span>, read directly from the Solana blockchain. Part 2A of the Securitize Product Intern take-home.</p>
 </main>
 <div id="tip" role="tooltip"></div>
-<script src="data/results.js"></script>
+<script src="data/all/results.js"></script>
 <script>
 (function () {
-  const R = window.RESULTS;
+  const R = window.RESULTS, S = R.summary;
   const CATS = [
-    ["DEX pool", "--c-dex"], ["Lending", "--c-lend"], ["Unnamed program address", "--c-prog", 1],
-    ["Exchange", "--c-cex"], ["Issuer", "--c-iss"], ["Individual wallets", "--c-wal", 1],
+    ["Lending", "Lending", "--c-lend"], ["DEX pool", "DEX pools", "--c-dex"], ["Other DeFi", "Other DeFi", "--c-other"],
+    ["Unnamed program address", "Unnamed programs", "--c-prog", 1], ["Exchange", "Exchanges", "--c-cex"],
+    ["Individual wallets", "Wallets", "--c-wal", 1],
   ];
   const fmt = (x) => (x < 0.1 && x > 0 ? x.toFixed(2) : x.toFixed(1)) + "%";
-  const toks = R.tokens;
-  let circ = true;
+  const usd = (x) => x >= 1e9 ? "$" + (x / 1e9).toFixed(1) + "B" : x >= 1e6 ? "$" + (x / 1e6).toFixed(1) + "M" : "$" + Math.round(x / 1e3) + "k";
+  const K = {
+    public: usd(S.circulating_usd_B), defi: usd(S.defi_usd), defipct: fmt(S.defi_pct_of_circulating_B),
+    top4: Math.round(S.top4_venues_pct_of_defi) + "%", wal: fmt(R.categories["Individual wallets"].pct),
+    cex: fmt(R.categories["Exchange"].pct), ntok: S.tokens_with_supply.toLocaleString("en-US"),
+    supply: usd(S.all_tokens_supply_usd), iss: usd(S.all_tokens_usd.Issuer), shared: usd(S.all_tokens_usd["Shared wallet"]),
+    publicall: usd(S.all_tokens_public_usd), top100share: fmt(S.top_n_pct_of_all_public_value), thr: usd(S.owner_threshold_usd),
+    checked: S.large_owners_checked_by_hand, c2share: Math.round(S.chart2_tokens_pct_of_defi) + "%",
+    kamino: fmt(S.kamino_pct_of_defi), other: usd(S.usd["Other DeFi"]), defiA: fmt(S.defi_pct_of_circulating_A),
+  };
+  document.querySelectorAll("[data-k]").forEach(e => e.textContent = K[e.dataset.k]);
+  document.getElementById("slots").textContent = S.slot_min.toLocaleString() + "–" + S.slot_max.toLocaleString();
 
-  const t0 = new Date(R.snapshot_started_utc);
-  document.getElementById("when").textContent = t0.toUTCString().slice(5, 22) + " UTC";
-  document.getElementById("slots").textContent = R.slot_min.toLocaleString() + "–" + R.slot_max.toLocaleString();
-  document.getElementById("samectl").textContent = R.mints_with_same_issuer_controls.toLocaleString() + " of " + R.listed_mints.toLocaleString();
-  document.getElementById("gap").textContent = (R.slot_max - R.slot_min).toLocaleString();
-  const mins = Math.max(1, Math.round((R.slot_max - R.slot_min) * 0.4 / 60));
-  document.getElementById("gapmin").textContent = "about " + mins + (mins === 1 ? " minute" : " minutes") + " at 0.4 s per slot";
-
-  const n = (x) => x.toLocaleString("en-US");
-  document.getElementById("funnel").innerHTML =
-    `<span><b>${n(R.api_listed_mints)}</b>xStocks listed on Solana</span><span class="arr">→</span>` +
-    `<span><b>${n(R.mints_ranked)}</b>with circulating supply and a price</span><span class="arr">→</span>` +
-    `<span><b>${R.shortlist.length}</b>largest by circulating value</span><span class="arr">→</span>` +
-    `<span class="last"><b>${toks.length}</b>with the most holders</span>`;
-  const maxH = Math.max(...R.shortlist.map(x => x.owners_excluding_issuer));
-  document.getElementById("pick").innerHTML =
-    `<thead><tr><th style="text-align:left">Rank by value</th><th>Token</th><th>Circulating value</th><th>Holders</th><th>Analysed</th></tr></thead><tbody>` +
-    R.shortlist.map(x => `<tr class="${x.kept ? "kept" : "dropped"}"><td style="text-align:left">${x.rank}</td><td>${x.symbol}</td>
-      <td>$${(x.circulating_value_usd / 1e6).toFixed(1)}M</td><td>${n(x.owners_excluding_issuer)}</td>
-      <td>${x.kept ? "✓" : ""}</td></tr>`).join("") + "</tbody>";
-
-  const legend = document.getElementById("legend");
-  const chart = document.getElementById("chart");
   const tip = document.getElementById("tip");
+  function hover(el, html) {
+    const show = (e) => {
+      tip.innerHTML = html; tip.style.display = "block";
+      const r = el.getBoundingClientRect();
+      const x = e && e.clientX ? e.clientX : r.left + r.width / 2, y = e && e.clientY ? e.clientY : r.top;
+      tip.style.left = Math.min(x + 12, window.innerWidth - 320) + "px"; tip.style.top = (y + 16) + "px";
+    };
+    el.addEventListener("mousemove", show); el.addEventListener("focus", () => show(null));
+    el.addEventListener("mouseleave", () => tip.style.display = "none"); el.addEventListener("blur", () => tip.style.display = "none");
+  }
+
+  // Chart 1: share of the public's holdings by type of holder
+  const MAX = 60;
+  const cols = document.getElementById("cols");
+  cols.innerHTML = [0, 20, 40, 60].map(g => `<div class="grid" style="bottom:${g / MAX * 100}%"><span>${g}%</span></div>`).join("") +
+    `<div class="plot">` + CATS.map(([c, name, v]) => {
+      const x = R.categories[c];
+      return `<div class="col" role="listitem" aria-label="${name}: ${fmt(x.pct)}, ${usd(x.usd)}">
+        <div class="val" style="bottom:${x.pct / MAX * 100}%">${fmt(x.pct)}<small>${usd(x.usd)}</small></div>
+        <div class="colbar" style="height:${x.pct / MAX * 100}%;background:var(${v})"></div></div>`;
+    }).join("") + `</div>`;
+  document.getElementById("colnames").innerHTML = CATS.map(([, name]) => `<span>${name.replace("Exchanges", "Ex\u00ADchanges")}</span>`).join("");
+
+  // Chart 2: the 10 tokens with the most DeFi value, then the other 90
+  document.getElementById("legend").innerHTML = CATS.map(([, name, v]) => `<span><i style="background:var(${v})"></i>${name}</span>`).join("");
   const ctx = document.createElement("canvas").getContext("2d");
   ctx.font = "600 12px system-ui, -apple-system, 'Segoe UI', sans-serif";
-
-  const minw = (text) => Math.ceil(ctx.measureText(text).width) + 12;
-  function shares(t) { return circ ? t.pct_of_circulating : t.pct_of_supply; }
+  const fits = (text, px) => ctx.measureText(text).width + 8 <= px;
+  const chart = document.getElementById("chart");
   function draw() {
-    const cats = CATS.filter(([c]) => !(circ && c === "Issuer"));
-    legend.innerHTML = cats.map(([c, v]) => `<span><i style="background:var(${v})"></i>${c}</span>`).join("");
-    chart.innerHTML = toks.map(t => `
+    chart.innerHTML = R.chart2.map((t, i) => (i === R.chart2.length - 1 ? '<div class="sep"></div>' : "") + `
       <div class="row" role="listitem">
-        <div class="name">${t.symbol}<small>DeFi ${fmt(t.defi_pct_of_circulating)}</small></div>
-        <div><div class="bar">${cats.filter(([c]) => shares(t)[c] > 0).map(([c, v, light]) => `
-          <div class="seg${light ? " light" : ""}" tabindex="0" data-sym="${t.symbol}" data-cat="${c}"
-            data-pct="${shares(t)[c]}" aria-label="${t.symbol}, ${c}: ${fmt(shares(t)[c])}"
-            style="flex:${shares(t)[c]} 1 0;min-width:${minw(fmt(shares(t)[c]))}px;background:var(${v})">${fmt(shares(t)[c])}</div>`).join("")}</div></div>
+        <div class="name">${t.name}<small>DeFi ${fmt(t.defi_pct)} · ${usd(t.public_usd)}</small></div>
+        <div class="bar">${CATS.filter(([c]) => t.pct[c] > 0).map(([c, name, v, light]) =>
+          `<div class="seg${light ? " light" : ""}" tabindex="0" data-t="${t.name}" data-c="${name}" data-p="${t.pct[c]}"
+            aria-label="${t.name}, ${name}: ${fmt(t.pct[c])}" style="flex:${t.pct[c]} 1 0;background:var(${v})"></div>`).join("")}</div>
       </div>`).join("");
-    document.getElementById("chartnote").textContent = circ
-      ? "Each bar is 100% of the token's circulating supply on Solana (supply minus the issuer's own wallets). Very small segments are drawn a little wider so their % fits."
-      : "Each bar is 100% of the token's supply on Solana, including what the issuer's own wallets hold. Very small segments are drawn a little wider so their % fits.";
     chart.querySelectorAll(".seg").forEach(s => {
-      s.addEventListener("mousemove", e => show(e, s));
-      s.addEventListener("focus", () => show(null, s));
-      s.addEventListener("mouseleave", () => tip.style.display = "none");
-      s.addEventListener("blur", () => tip.style.display = "none");
+      const label = fmt(+s.dataset.p);
+      s.textContent = fits(label, s.getBoundingClientRect().width) ? label : "";
+      hover(s, `<b>${s.dataset.t} · ${s.dataset.c}</b>${label} of what the public holds`);
     });
-    document.getElementById("bCirc").setAttribute("aria-pressed", String(circ));
-    document.getElementById("bTotal").setAttribute("aria-pressed", String(!circ));
   }
-  function show(e, s) {
-    const t = toks.find(x => x.symbol === s.dataset.sym);
-    const key = circ ? "pct_of_circulating" : "pct_of_supply";
-    const vs = t.venues.filter(v => v.category === s.dataset.cat && v[key] >= 0.01);
-    tip.innerHTML = `<b>${s.dataset.sym} · ${s.dataset.cat}</b>${fmt(+s.dataset.pct)} of ${circ ? "circulating" : "total Solana"} supply` +
-      (vs.length ? "<br>" + vs.map(v => `${v.venue}: ${fmt(v[key])}`).join("<br>") : "");
-    tip.style.display = "block";
-    const r = s.getBoundingClientRect();
-    const x = e && e.clientX ? e.clientX : r.left + r.width / 2;
-    const y = e && e.clientY ? e.clientY : r.top;
-    tip.style.left = Math.min(x + 12, window.innerWidth - 320) + "px";
-    tip.style.top = (y + 16) + "px";
-  }
-  document.getElementById("bCirc").onclick = () => { circ = true; draw(); };
-  document.getElementById("bTotal").onclick = () => { circ = false; draw(); };
   window.addEventListener("resize", draw);
   draw();
 
-  // DeFi supply by venue
-  const PROTO = [["Kamino", "#00b894", 0], ["Jupiter Lend", "#0a7d66", 0], ["Raydium", "#257de0", 0], ["Orca", "#8dbcf2", 1]];
-  const proto = (v) => PROTO.find(([p]) => v.startsWith(p)) || ["Other", "#999", 1];
-  const short = (v) => v.replace("Kamino Lend (Sentora xStocks market)", "Kamino Sentora")
-    .replace("Kamino Lend (xStocks market)", "Kamino xStocks").replace("Raydium CLMM pool (", "Raydium ")
-    .replace("Raydium pools (vault authority #2)", "Raydium vault #2").replace("Orca Whirlpool (", "Orca ").replace(")", "");
-  document.getElementById("vlegend").innerHTML = PROTO.map(([p, col]) =>
-    `<span><i style="background:${col}"></i>${p}${p.startsWith("Ray") || p === "Orca" ? " (DEX)" : " (lending)"}</span>`).join("");
+  // Chart 3: DeFi venues
+  const NAMES = { "Kamino Lend (Sentora xStocks market)": "Kamino Lend (Sentora market)",
+    "Raydium pools (vault authority #2)": "Raydium (second vault authority)" };
+  const top = R.venues[0].pct_of_defi;
   const vchart = document.getElementById("vchart");
-  function drawVenues() {
-    vchart.innerHTML = toks.map(t => {
-      const dv = t.venues.filter(v => v.category === "DEX pool" || v.category === "Lending");
-      const segs = dv.map(v => {
-        const [, col, light] = proto(v.venue);
-        const share = 100 * v.pct_of_circulating / t.defi_pct_of_circulating;
-        return `<div class="seg${light ? " light" : ""}" title="${short(v.venue)}: ${fmt(share)}"
-          aria-label="${t.symbol}, ${v.venue}: ${fmt(share)} of its DeFi supply"
-          style="flex:${share} 1 0;min-width:${minw(fmt(share))}px;background:${col}">${fmt(share)}</div>`;
-      }).join("");
-      return `<div class="row" role="listitem"><div class="name">${t.symbol}
-          <small>${t.defi_venue_count} venue${t.defi_venue_count === 1 ? "" : "s"}</small></div>
-        <div class="bar">${segs}</div></div>`;
-    }).join("");
-  }
-  window.addEventListener("resize", drawVenues);
-  drawVenues();
+  vchart.innerHTML = R.venues.map(v => {
+    const name = NAMES[v.venue] || v.venue, lend = v.category === "Lending";
+    return `<div class="row wide" role="listitem"><div style="font-size:14px">${name}</div>
+      <div class="vbar"><div class="fill" tabindex="0" data-n="${name}" data-p="${v.pct_of_defi}" data-u="${v.usd}" data-c="${v.category}"
+        aria-label="${name}: ${fmt(v.pct_of_defi)} of DeFi, ${usd(v.usd)}"
+        style="width:${(v.pct_of_defi / top * 78).toFixed(2)}%;background:var(${lend ? "--c-lend" : "--c-dex"})"></div>
+        <span class="v">${fmt(v.pct_of_defi)}<small>${usd(v.usd)}</small></span></div></div>`;
+  }).join("");
+  vchart.querySelectorAll(".fill").forEach(f => hover(f, `<b>${f.dataset.n}</b>${f.dataset.c}: ${fmt(+f.dataset.p)} of the xStocks in DeFi, ${usd(+f.dataset.u)}` +
+    (f.dataset.n.startsWith("Raydium (second") ? "<br>Raydium pools whose tokens are held by a second Raydium-owned account" : "")));
 })();
 </script>
 </body>

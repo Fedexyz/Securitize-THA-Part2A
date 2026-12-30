@@ -17,6 +17,11 @@ Usage:  python3 snapshot.py            (about 5 minutes; no API keys)
         python3 snapshot.py --add MINT "reason"
                                        adds steps 5-6 for one more token to the existing snapshot, and records
                                        the reason and time in raw/manifest.json ("top_ups") and raw/run.log.
+        python3 snapshot.py --add-all "reason"
+                                       the same for every listed mint with a supply that has no holder list yet
+                                       (resumable: run it again after a stop and it continues).
+        python3 snapshot.py --add-programs FILE "reason"
+                                       which program owns each program address listed in FILE (one per line).
 Optional: SOLANA_RPC=https://... to use another node.
 """
 import datetime
@@ -138,6 +143,13 @@ class Recorder:
     def rpc(self, role, method, params, **meta):
         res = self.save(role, RPC, {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}, **meta)
         return res["result"]
+
+    def checkpoint(self):
+        """Write the manifest so far (top-up still marked as running), so a stopped run loses nothing."""
+        partial = dict(self.top_up, running=True, last_seq=len(self.entries))
+        head = dict(self.head, top_ups=self.head.get("top_ups", []) + [partial])
+        with open(MANIFEST, "w") as f:
+            json.dump(dict(head, entries=self.entries), f, indent=1)
 
     def close(self):
         if self.top_up:
@@ -264,8 +276,58 @@ def top_up(mint, reason):
     rec.close()
 
 
+def top_up_all(reason):
+    """Steps 5-6 for every listed mint with a supply on Solana that has no holder list yet (resumable)."""
+    with open(MANIFEST) as f:
+        man = json.load(f)
+    sym = {}
+    for e in man["entries"]:
+        if e["role"] == "api_assets":
+            with gzip.open(os.path.join(RAW, e["file"])) as g:
+                for t in json.load(g)["nodes"]:
+                    for dep in t["deployments"]:
+                        if dep["network"] == "Solana":
+                            sym[dep["address"]] = t["symbol"]
+    with_supply = []
+    for e in man["entries"]:
+        if e["role"] == "rpc_mints":
+            with gzip.open(os.path.join(RAW, e["file"])) as g:
+                res = json.load(g)["result"]
+            chunk = e["request_body"]["params"][0]
+            for a, acc in zip(chunk, res["value"]):
+                if acc and int(acc["data"]["parsed"]["info"]["supply"]) > 0:
+                    with_supply.append(a)
+    done = {e["mint"] for e in man["entries"] if e["role"] == "rpc_holders"}
+    todo = [a for a in with_supply if a not in done]
+    rec = Recorder(top_up_reason=reason)
+    rec.say(f"{len(with_supply)} mints with a supply; {len(done)} already have a holder list; {len(todo)} to fetch")
+    for i, a in enumerate(todo, 1):
+        fetch_holders(rec, a, sym[a])
+        if i % 50 == 0:
+            rec.checkpoint()
+            rec.say(f"  checkpoint: {i} of {len(todo)} done")
+        time.sleep(0.4)  # be polite to the free node
+    rec.close()
+
+
+def top_up_owner_programs(path, reason):
+    """Which program owns each listed address (program addresses only, one per line): step 6 for owners below 0.5%."""
+    addrs = [a.strip() for a in open(path) if a.strip()]
+    rec = Recorder(top_up_reason=reason)
+    for i in range(0, len(addrs), 100):
+        rec.rpc("rpc_large_owners", "getMultipleAccounts",
+                [addrs[i:i + 100], {"encoding": "base64", "dataSlice": {"offset": 0, "length": 0}}],
+                symbol="owner_programs", chunk=i // 100)
+    rec.say(f"Looked up the owning program of {len(addrs)} addresses")
+    rec.close()
+
+
 if __name__ == "__main__":
     if len(sys.argv) == 4 and sys.argv[1] == "--add":
         top_up(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) == 4 and sys.argv[1] == "--add-programs":
+        top_up_owner_programs(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) == 3 and sys.argv[1] == "--add-all":
+        top_up_all(sys.argv[2])
     else:
         main()

@@ -1,0 +1,11 @@
+program,protocol,category,source
+CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK,Raydium CLMM,DEX pool,"Owner of the Raydium CLMM pool accounts already named in labels.csv (e.g. TSLAx-USDC, GOOGLx-USDC), Solscan names ""Raydium (… ) Market"""
+whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc,Orca Whirlpools,DEX pool,Owner of the Orca Whirlpool account already named in labels.csv (GOOGLx-USDC)
+jupeiUmn818Jg1ekPURTpr4mFo29p46vygyykFJ3wZC,Jupiter Lend,Lending,"Owner of the Jupiter Lend vault account already named in labels.csv (Solscan ""Jupiter Lend: Supply Vault Owner"")"
+REALQqNEomY6cQGZJUGwywTBD2UmDT32rZcNnfxQ5N2,Byreal CLMM,DEX pool,"Solscan public name ""Byreal: CLMM"", tag Decentralized Exchange (checked 30 Dec)"
+LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo,Meteora DLMM,DEX pool,"Solscan public name ""Meteora DLMM Program"", tag Decentralized Exchange (checked 30 Dec)"
+pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA,Pump.fun AMM,DEX pool,"Solscan public name ""Pump.fun AMM"", tag Decentralized Exchange (checked 30 Dec)"
+3vyr9DRfMZb2KvUQdnps7YG3PY38XdguLBQaJ2DFkSxk,DiversiFi,DEX pool,"Solscan public name ""DiversiFi Main"", tag Decentralized Exchange (checked 30 Dec)"
+goonuddtQRrWqqn5nFyczVKaie28f3kDkHWkHtURSLE,GoonFi V2,DEX pool,"Solscan public name ""GoonFi V2"", tag Proprietary AMM (checked 30 Dec)"
+SCoRcH8c2dpjvcJD6FiPbCSQyQgu3PcUAWj2Xxx3mqn,Scorch,DEX pool,"Solscan public name ""Scorch"", tag Proprietary AMM (checked 30 Dec)"
+XP1BRLn8eCYSygrd8er5P4GKdzqKbC3DLoSsS5UYVZy,Exponent,Other DeFi,"Solscan public name ""Exponent Generic Standard Program"", tags Exponent.finance, DeFi (yield protocol, not a DEX or lending market; checked 30 Dec)"

@@ -1,0 +1,2520 @@
+{
+ "summary": {
+  "tokens_with_supply": 1532,
+  "holder_lists_complete": 1532,
+  "tokens_missing_holder_list": [],
+  "tokens_priced_and_counted": 1522,
+  "shared_wallets_found": 1,
+  "slot_min": 487814811,
+  "slot_max": 487916835,
+  "usd": {
+   "DEX pool": 20167771.98,
+   "Lending": 40888195.66,
+   "Other DeFi": 1197280.8,
+   "Unnamed program address": 7931327.93,
+   "Exchange": 237759479.68,
+   "Shared wallet": 400381365.38,
+   "Individual wallets": 289543532.24,
+   "Issuer": 3683969568.95
+  },
+  "circulating_usd_A": 997868953.67,
+  "circulating_usd_B": 597487588.29,
+  "defi_usd": 61055967.64,
+  "defi_pct_of_circulating_A": 6.1186,
+  "defi_pct_of_circulating_B": 10.2188,
+  "defi_venues": 12,
+  "largest_venue": "Kamino Lend (xStocks market)",
+  "largest_venue_pct_of_defi": 31.9176,
+  "top3_venues_pct_of_defi": 72.7757,
+  "hhi_defi_venues": 2130,
+  "tokens_with_any_defi": 33,
+  "tokens_with_lending": 10,
+  "top_n": 100,
+  "top_n_pct_of_all_public_value": 96.8903,
+  "top_n_pct_of_all_defi": 99.9964,
+  "all_tokens_public_usd": 616664248.39,
+  "all_tokens_defi_usd": 61058185.27,
+  "large_owners": 75,
+  "large_owners_unlabelled": 39,
+  "all_tokens_usd": {
+   "DEX pool": 20169989.61,
+   "Lending": 40888195.66,
+   "Other DeFi": 1197280.8,
+   "Unnamed program address": 8028980.64,
+   "Exchange": 250169320.38,
+   "Shared wallet": 5594295134.7,
+   "Individual wallets": 296210481.3,
+   "Issuer": 13004439887.93
+  },
+  "all_tokens_supply_usd": 19215399271.02,
+  "top5_tokens_pct_of_defi": 75.5347,
+  "largest_defi_token": "SPYx",
+  "largest_defi_token_pct_of_defi": 30.3942,
+  "owner_threshold_usd": 597487.59,
+  "large_owners_checked_by_hand": 12,
+  "large_owners_named": 23,
+  "unlabelled_usd": 36648460.45,
+  "unlabelled_max_usd": 1572429.03,
+  "chart2_tokens_pct_of_defi": 94.4469,
+  "kamino_pct_of_defi": 47.4576,
+  "top4_venues_pct_of_defi": 88.3158,
+  "lending_pct_of_defi": 66.9684
+ },
+ "chart2": [
+  {
+   "name": "SPYx",
+   "tokens": 1,
+   "public_usd": 52897753.27,
+   "defi_usd": 18557503.17,
+   "defi_pct": 35.0818,
+   "pct": {
+    "DEX pool": 4.4434,
+    "Lending": 30.6385,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.8076,
+    "Exchange": 14.8066,
+    "Individual wallets": 48.304
+   }
+  },
+  {
+   "name": "NVDAx",
+   "tokens": 1,
+   "public_usd": 85435681.36,
+   "defi_usd": 9570717.3,
+   "defi_pct": 11.2022,
+   "pct": {
+    "DEX pool": 3.9373,
+    "Lending": 7.265,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.175,
+    "Exchange": 28.1283,
+    "Individual wallets": 59.4944
+   }
+  },
+  {
+   "name": "MSTRx",
+   "tokens": 1,
+   "public_usd": 47720758.78,
+   "defi_usd": 6450043.34,
+   "defi_pct": 13.5162,
+   "pct": {
+    "DEX pool": 1.6261,
+    "Lending": 11.8901,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.5628,
+    "Exchange": 50.1041,
+    "Individual wallets": 35.8169
+   }
+  },
+  {
+   "name": "QQQx",
+   "tokens": 1,
+   "public_usd": 28710372.62,
+   "defi_usd": 6211394.6,
+   "defi_pct": 21.6347,
+   "pct": {
+    "DEX pool": 4.9558,
+    "Lending": 16.6789,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.958,
+    "Exchange": 26.0877,
+    "Individual wallets": 50.3196
+   }
+  },
+  {
+   "name": "TSLAx",
+   "tokens": 1,
+   "public_usd": 47772433.0,
+   "defi_usd": 5328780.66,
+   "defi_pct": 11.1545,
+   "pct": {
+    "DEX pool": 3.6081,
+    "Lending": 7.5464,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.6716,
+    "Exchange": 26.2998,
+    "Individual wallets": 60.8742
+   }
+  },
+  {
+   "name": "CRCLx",
+   "tokens": 1,
+   "public_usd": 41473993.38,
+   "defi_usd": 4547999.33,
+   "defi_pct": 10.9659,
+   "pct": {
+    "DEX pool": 5.7522,
+    "Lending": 5.2137,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.6802,
+    "Exchange": 34.7956,
+    "Individual wallets": 52.5584
+   }
+  },
+  {
+   "name": "GOOGLx",
+   "tokens": 1,
+   "public_usd": 30372985.15,
+   "defi_usd": 3679556.55,
+   "defi_pct": 12.1146,
+   "pct": {
+    "DEX pool": 6.2103,
+    "Lending": 5.9043,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.3356,
+    "Exchange": 42.7589,
+    "Individual wallets": 43.7909
+   }
+  },
+  {
+   "name": "GLDx",
+   "tokens": 1,
+   "public_usd": 7869266.88,
+   "defi_usd": 1375430.52,
+   "defi_pct": 17.4785,
+   "pct": {
+    "DEX pool": 17.4785,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 3.6969,
+    "Exchange": 42.8485,
+    "Individual wallets": 35.976
+   }
+  },
+  {
+   "name": "SPCXx",
+   "tokens": 1,
+   "public_usd": 52855700.95,
+   "defi_usd": 1287545.08,
+   "defi_pct": 2.436,
+   "pct": {
+    "DEX pool": 2.436,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.6876,
+    "Exchange": 51.2967,
+    "Individual wallets": 45.5797
+   }
+  },
+  {
+   "name": "METAx",
+   "tokens": 1,
+   "public_usd": 7011831.24,
+   "defi_usd": 656468.04,
+   "defi_pct": 9.3623,
+   "pct": {
+    "DEX pool": 9.3623,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 4.3327,
+    "Exchange": 45.9844,
+    "Individual wallets": 40.3206
+   }
+  },
+  {
+   "name": "Other 90 tokens",
+   "tokens": 90,
+   "public_usd": 195366811.66,
+   "defi_usd": 3390529.05,
+   "defi_pct": 1.7355,
+   "pct": {
+    "DEX pool": 1.5047,
+    "Lending": 0.2308,
+    "Other DeFi": 0.6128,
+    "Unnamed program address": 1.1677,
+    "Exchange": 51.5972,
+    "Individual wallets": 44.8868
+   }
+  }
+ ],
+ "categories": {
+  "DEX pool": {
+   "usd": 20167771.98,
+   "pct": 3.3754
+  },
+  "Lending": {
+   "usd": 40888195.66,
+   "pct": 6.8434
+  },
+  "Other DeFi": {
+   "usd": 1197280.8,
+   "pct": 0.2004
+  },
+  "Unnamed program address": {
+   "usd": 7931327.93,
+   "pct": 1.3274
+  },
+  "Exchange": {
+   "usd": 237759479.68,
+   "pct": 39.7932
+  },
+  "Individual wallets": {
+   "usd": 289543532.24,
+   "pct": 48.4602
+  }
+ },
+ "venues": [
+  {
+   "venue": "Kamino Lend (xStocks market)",
+   "category": "Lending",
+   "usd": 19487575.01,
+   "pct_of_defi": 31.9176
+  },
+  {
+   "venue": "Raydium CLMM",
+   "category": "DEX pool",
+   "usd": 13033854.18,
+   "pct_of_defi": 21.3474
+  },
+  {
+   "venue": "Jupiter Lend",
+   "category": "Lending",
+   "usd": 11912473.74,
+   "pct_of_defi": 19.5107
+  },
+  {
+   "venue": "Kamino Lend (Sentora xStocks market)",
+   "category": "Lending",
+   "usd": 9488146.91,
+   "pct_of_defi": 15.5401
+  },
+  {
+   "venue": "Raydium pools (vault authority #2)",
+   "category": "DEX pool",
+   "usd": 2345566.94,
+   "pct_of_defi": 3.8417
+  },
+  {
+   "venue": "Orca Whirlpools",
+   "category": "DEX pool",
+   "usd": 2184650.33,
+   "pct_of_defi": 3.5781
+  },
+  {
+   "venue": "Byreal CLMM",
+   "category": "DEX pool",
+   "usd": 1323508.47,
+   "pct_of_defi": 2.1677
+  },
+  {
+   "venue": "Meteora DLMM",
+   "category": "DEX pool",
+   "usd": 463709.84,
+   "pct_of_defi": 0.7595
+  },
+  {
+   "venue": "GoonFi V2",
+   "category": "DEX pool",
+   "usd": 317311.25,
+   "pct_of_defi": 0.5197
+  },
+  {
+   "venue": "Scorch",
+   "category": "DEX pool",
+   "usd": 316926.05,
+   "pct_of_defi": 0.5191
+  },
+  {
+   "venue": "DiversiFi",
+   "category": "DEX pool",
+   "usd": 154232.05,
+   "pct_of_defi": 0.2526
+  },
+  {
+   "venue": "Pump.fun AMM",
+   "category": "DEX pool",
+   "usd": 28012.86,
+   "pct_of_defi": 0.0459
+  }
+ ],
+ "tokens": [
+  {
+   "symbol": "NVDAx",
+   "rank": 1,
+   "public_usd": 85435681.36,
+   "defi_usd": 9570717.3,
+   "defi_pct": 11.2022,
+   "pct": {
+    "DEX pool": 3.9373,
+    "Lending": 7.265,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.175,
+    "Exchange": 28.1283,
+    "Individual wallets": 59.4944
+   },
+   "venues": [
+    {
+     "venue": "Kamino Lend (Sentora xStocks market)",
+     "category": "Lending",
+     "pct": 4.1119
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 2.3725
+    },
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 2.0297
+    },
+    {
+     "venue": "Jupiter Lend",
+     "category": "Lending",
+     "pct": 1.1233
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.5304
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 0.4653
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 0.2095
+    },
+    {
+     "venue": "Meteora DLMM",
+     "category": "DEX pool",
+     "pct": 0.1468
+    },
+    {
+     "venue": "GoonFi V2",
+     "category": "DEX pool",
+     "pct": 0.1288
+    },
+    {
+     "venue": "Scorch",
+     "category": "DEX pool",
+     "pct": 0.084
+    }
+   ]
+  },
+  {
+   "symbol": "SPYx",
+   "rank": 2,
+   "public_usd": 52897753.27,
+   "defi_usd": 18557503.17,
+   "defi_pct": 35.0818,
+   "pct": {
+    "DEX pool": 4.4434,
+    "Lending": 30.6385,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.8076,
+    "Exchange": 14.8066,
+    "Individual wallets": 48.304
+   },
+   "venues": [
+    {
+     "venue": "Jupiter Lend",
+     "category": "Lending",
+     "pct": 16.7323
+    },
+    {
+     "venue": "Kamino Lend (Sentora xStocks market)",
+     "category": "Lending",
+     "pct": 7.5097
+    },
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 6.3965
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 2.961
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 0.5373
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.3105
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 0.2348
+    },
+    {
+     "venue": "GoonFi V2",
+     "category": "DEX pool",
+     "pct": 0.2179
+    },
+    {
+     "venue": "Meteora DLMM",
+     "category": "DEX pool",
+     "pct": 0.1395
+    },
+    {
+     "venue": "Scorch",
+     "category": "DEX pool",
+     "pct": 0.0424
+    }
+   ]
+  },
+  {
+   "symbol": "SPCXx",
+   "rank": 3,
+   "public_usd": 52855700.95,
+   "defi_usd": 1287545.08,
+   "defi_pct": 2.436,
+   "pct": {
+    "DEX pool": 2.436,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.6876,
+    "Exchange": 51.2967,
+    "Individual wallets": 45.5797
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 1.1763
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 1.0132
+    },
+    {
+     "venue": "Scorch",
+     "category": "DEX pool",
+     "pct": 0.1401
+    },
+    {
+     "venue": "Meteora DLMM",
+     "category": "DEX pool",
+     "pct": 0.0588
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 0.0476
+    }
+   ]
+  },
+  {
+   "symbol": "TSLAx",
+   "rank": 4,
+   "public_usd": 47772433.0,
+   "defi_usd": 5328780.66,
+   "defi_pct": 11.1545,
+   "pct": {
+    "DEX pool": 3.6081,
+    "Lending": 7.5464,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.6716,
+    "Exchange": 26.2998,
+    "Individual wallets": 60.8742
+   },
+   "venues": [
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 4.9848
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 2.9863
+    },
+    {
+     "venue": "Jupiter Lend",
+     "category": "Lending",
+     "pct": 2.5616
+    },
+    {
+     "venue": "GoonFi V2",
+     "category": "DEX pool",
+     "pct": 0.1926
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 0.1663
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0906
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 0.0721
+    },
+    {
+     "venue": "Meteora DLMM",
+     "category": "DEX pool",
+     "pct": 0.0524
+    },
+    {
+     "venue": "Scorch",
+     "category": "DEX pool",
+     "pct": 0.0478
+    }
+   ]
+  },
+  {
+   "symbol": "MSTRx",
+   "rank": 5,
+   "public_usd": 47720758.78,
+   "defi_usd": 6450043.34,
+   "defi_pct": 13.5162,
+   "pct": {
+    "DEX pool": 1.6261,
+    "Lending": 11.8901,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.5628,
+    "Exchange": 50.1041,
+    "Individual wallets": 35.8169
+   },
+   "venues": [
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 11.8901
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 1.436
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 0.1564
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0337
+    }
+   ]
+  },
+  {
+   "symbol": "CRCLx",
+   "rank": 6,
+   "public_usd": 41473993.38,
+   "defi_usd": 4547999.33,
+   "defi_pct": 10.9659,
+   "pct": {
+    "DEX pool": 5.7522,
+    "Lending": 5.2137,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.6802,
+    "Exchange": 34.7956,
+    "Individual wallets": 52.5584
+   },
+   "venues": [
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 5.2137
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 4.4589
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 1.0566
+    },
+    {
+     "venue": "Scorch",
+     "category": "DEX pool",
+     "pct": 0.2048
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0319
+    }
+   ]
+  },
+  {
+   "symbol": "GOOGLx",
+   "rank": 7,
+   "public_usd": 30372985.15,
+   "defi_usd": 3679556.55,
+   "defi_pct": 12.1146,
+   "pct": {
+    "DEX pool": 6.2103,
+    "Lending": 5.9043,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.3356,
+    "Exchange": 42.7589,
+    "Individual wallets": 43.7909
+   },
+   "venues": [
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 5.9043
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 3.073
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 2.1981
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 0.3859
+    },
+    {
+     "venue": "DiversiFi",
+     "category": "DEX pool",
+     "pct": 0.2414
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.2178
+    },
+    {
+     "venue": "Scorch",
+     "category": "DEX pool",
+     "pct": 0.0941
+    }
+   ]
+  },
+  {
+   "symbol": "QQQx",
+   "rank": 8,
+   "public_usd": 28710372.62,
+   "defi_usd": 6211394.6,
+   "defi_pct": 21.6347,
+   "pct": {
+    "DEX pool": 4.9558,
+    "Lending": 16.6789,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.958,
+    "Exchange": 26.0877,
+    "Individual wallets": 50.3196
+   },
+   "venues": [
+    {
+     "venue": "Kamino Lend (Sentora xStocks market)",
+     "category": "Lending",
+     "pct": 6.9752
+    },
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 6.6456
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 4.0518
+    },
+    {
+     "venue": "Jupiter Lend",
+     "category": "Lending",
+     "pct": 3.0581
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 0.3438
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 0.3232
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.2369
+    }
+   ]
+  },
+  {
+   "symbol": "ANTx",
+   "rank": 9,
+   "public_usd": 26977256.14,
+   "defi_usd": 45539.12,
+   "defi_pct": 0.1688,
+   "pct": {
+    "DEX pool": 0.1688,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.3314,
+    "Exchange": 83.1836,
+    "Individual wallets": 16.3162
+   },
+   "venues": [
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 0.1226
+    },
+    {
+     "venue": "Scorch",
+     "category": "DEX pool",
+     "pct": 0.0457
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0005
+    }
+   ]
+  },
+  {
+   "symbol": "JAAAx",
+   "rank": 10,
+   "public_usd": 17872411.37,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0,
+    "Exchange": 0.0164,
+    "Individual wallets": 99.9836
+   },
+   "venues": []
+  },
+  {
+   "symbol": "INTCx",
+   "rank": 11,
+   "public_usd": 11107650.64,
+   "defi_usd": 92247.07,
+   "defi_pct": 0.8305,
+   "pct": {
+    "DEX pool": 0.8305,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.7622,
+    "Exchange": 50.2034,
+    "Individual wallets": 48.2038
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 0.7048
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.1257
+    }
+   ]
+  },
+  {
+   "symbol": "MUx",
+   "rank": 12,
+   "public_usd": 10864438.83,
+   "defi_usd": 572.17,
+   "defi_pct": 0.0053,
+   "pct": {
+    "DEX pool": 0.0053,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0265,
+    "Exchange": 84.9043,
+    "Individual wallets": 15.0639
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0053
+    }
+   ]
+  },
+  {
+   "symbol": "SGOVx",
+   "rank": 13,
+   "public_usd": 10350848.7,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0008,
+    "Exchange": 0.5996,
+    "Individual wallets": 99.3996
+   },
+   "venues": []
+  },
+  {
+   "symbol": "COINx",
+   "rank": 14,
+   "public_usd": 8160375.81,
+   "defi_usd": 386111.23,
+   "defi_pct": 4.7315,
+   "pct": {
+    "DEX pool": 4.7315,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.0293,
+    "Exchange": 52.6898,
+    "Individual wallets": 41.5493
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 2.3989
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 1.1753
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 1.045
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.1123
+    }
+   ]
+  },
+  {
+   "symbol": "GLDx",
+   "rank": 15,
+   "public_usd": 7869266.88,
+   "defi_usd": 1375430.52,
+   "defi_pct": 17.4785,
+   "pct": {
+    "DEX pool": 17.4785,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 3.6969,
+    "Exchange": 42.8485,
+    "Individual wallets": 35.976
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 9.2057
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 3.3722
+    },
+    {
+     "venue": "Meteora DLMM",
+     "category": "DEX pool",
+     "pct": 2.6484
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 2.2522
+    }
+   ]
+  },
+  {
+   "symbol": "AAPLx",
+   "rank": 16,
+   "public_usd": 7846982.96,
+   "defi_usd": 508210.02,
+   "defi_pct": 6.4765,
+   "pct": {
+    "DEX pool": 3.9027,
+    "Lending": 2.5738,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 3.6407,
+    "Exchange": 36.0975,
+    "Individual wallets": 53.7853
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 2.6972
+    },
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 2.5738
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 1.2055
+    }
+   ]
+  },
+  {
+   "symbol": "METAx",
+   "rank": 17,
+   "public_usd": 7011831.24,
+   "defi_usd": 656468.04,
+   "defi_pct": 9.3623,
+   "pct": {
+    "DEX pool": 9.3623,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 4.3327,
+    "Exchange": 45.9844,
+    "Individual wallets": 40.3206
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 6.7536
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 1.4546
+    },
+    {
+     "venue": "DiversiFi",
+     "category": "DEX pool",
+     "pct": 1.1541
+    },
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 0.0
+    }
+   ]
+  },
+  {
+   "symbol": "AMZNx",
+   "rank": 18,
+   "public_usd": 6702803.92,
+   "defi_usd": 242178.65,
+   "defi_pct": 3.6131,
+   "pct": {
+    "DEX pool": 3.6131,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 2.557,
+    "Exchange": 38.8775,
+    "Individual wallets": 54.9523
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 2.4868
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.6239
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 0.5024
+    }
+   ]
+  },
+  {
+   "symbol": "STRCx",
+   "rank": 19,
+   "public_usd": 6473366.04,
+   "defi_usd": 114396.1,
+   "defi_pct": 1.7672,
+   "pct": {
+    "DEX pool": 1.7672,
+    "Lending": 0.0,
+    "Other DeFi": 15.6159,
+    "Unnamed program address": 5.1603,
+    "Exchange": 50.9427,
+    "Individual wallets": 26.5139
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 1.2319
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.5353
+    }
+   ]
+  },
+  {
+   "symbol": "HOODx",
+   "rank": 20,
+   "public_usd": 5973524.88,
+   "defi_usd": 551539.52,
+   "defi_pct": 9.2331,
+   "pct": {
+    "DEX pool": 5.0665,
+    "Lending": 4.1666,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.4798,
+    "Exchange": 50.4527,
+    "Individual wallets": 38.8344
+   },
+   "venues": [
+    {
+     "venue": "Kamino Lend (xStocks market)",
+     "category": "Lending",
+     "pct": 4.1666
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 3.1125
+    },
+    {
+     "venue": "Byreal CLMM",
+     "category": "DEX pool",
+     "pct": 1.6583
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.2958
+    }
+   ]
+  },
+  {
+   "symbol": "MSFTx",
+   "rank": 21,
+   "public_usd": 4706031.75,
+   "defi_usd": 435015.11,
+   "defi_pct": 9.2438,
+   "pct": {
+    "DEX pool": 9.2438,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 4.8739,
+    "Exchange": 38.089,
+    "Individual wallets": 47.7933
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 7.2571
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 1.9867
+    }
+   ]
+  },
+  {
+   "symbol": "SOXLx",
+   "rank": 22,
+   "public_usd": 4654315.85,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0004,
+    "Exchange": 75.0714,
+    "Individual wallets": 24.9282
+   },
+   "venues": []
+  },
+  {
+   "symbol": "SNDKx",
+   "rank": 23,
+   "public_usd": 4325806.48,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.3875,
+    "Exchange": 79.1998,
+    "Individual wallets": 20.4127
+   },
+   "venues": []
+  },
+  {
+   "symbol": "TQQQx",
+   "rank": 24,
+   "public_usd": 3812131.76,
+   "defi_usd": 37670.68,
+   "defi_pct": 0.9882,
+   "pct": {
+    "DEX pool": 0.9882,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.1854,
+    "Exchange": 63.712,
+    "Individual wallets": 35.1144
+   },
+   "venues": [
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 0.9829
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0053
+    }
+   ]
+  },
+  {
+   "symbol": "MRVLx",
+   "rank": 25,
+   "public_usd": 3636237.57,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0547,
+    "Exchange": 76.5864,
+    "Individual wallets": 23.3589
+   },
+   "venues": []
+  },
+  {
+   "symbol": "AVGOx",
+   "rank": 26,
+   "public_usd": 3314931.61,
+   "defi_usd": 173881.14,
+   "defi_pct": 5.2454,
+   "pct": {
+    "DEX pool": 5.2454,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.4563,
+    "Exchange": 51.4025,
+    "Individual wallets": 41.8958
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 5.2454
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0
+    }
+   ]
+  },
+  {
+   "symbol": "ORCLx",
+   "rank": 27,
+   "public_usd": 3168107.17,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.8028,
+    "Exchange": 76.3595,
+    "Individual wallets": 22.8377
+   },
+   "venues": []
+  },
+  {
+   "symbol": "TSMx",
+   "rank": 28,
+   "public_usd": 3103490.1,
+   "defi_usd": 28562.89,
+   "defi_pct": 0.9203,
+   "pct": {
+    "DEX pool": 0.9203,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.162,
+    "Exchange": 58.5841,
+    "Individual wallets": 40.3335
+   },
+   "venues": [
+    {
+     "venue": "Pump.fun AMM",
+     "category": "DEX pool",
+     "pct": 0.9026
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0177
+    }
+   ]
+  },
+  {
+   "symbol": "AMDx",
+   "rank": 29,
+   "public_usd": 2456102.01,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.1611,
+    "Exchange": 65.14,
+    "Individual wallets": 34.6989
+   },
+   "venues": []
+  },
+  {
+   "symbol": "PLTRx",
+   "rank": 30,
+   "public_usd": 2378567.56,
+   "defi_usd": 97762.41,
+   "defi_pct": 4.1101,
+   "pct": {
+    "DEX pool": 4.1101,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 4.0952,
+    "Exchange": 34.8553,
+    "Individual wallets": 56.9394
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 2.7224
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 1.3877
+    }
+   ]
+  },
+  {
+   "symbol": "LITEx",
+   "rank": 31,
+   "public_usd": 2366072.29,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0052,
+    "Exchange": 81.3346,
+    "Individual wallets": 18.6602
+   },
+   "venues": []
+  },
+  {
+   "symbol": "SKHYx",
+   "rank": 32,
+   "public_usd": 2151216.98,
+   "defi_usd": 151.75,
+   "defi_pct": 0.0071,
+   "pct": {
+    "DEX pool": 0.0071,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.1079,
+    "Exchange": 46.5862,
+    "Individual wallets": 53.2988
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0071
+    }
+   ]
+  },
+  {
+   "symbol": "BMNRx",
+   "rank": 33,
+   "public_usd": 1905155.53,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.4014,
+    "Exchange": 73.3234,
+    "Individual wallets": 26.2753
+   },
+   "venues": []
+  },
+  {
+   "symbol": "EWYx",
+   "rank": 34,
+   "public_usd": 1799121.04,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0001,
+    "Exchange": 76.6621,
+    "Individual wallets": 23.3378
+   },
+   "venues": []
+  },
+  {
+   "symbol": "NFLXx",
+   "rank": 35,
+   "public_usd": 1744787.04,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.0647,
+    "Exchange": 68.4522,
+    "Individual wallets": 30.4831
+   },
+   "venues": []
+  },
+  {
+   "symbol": "BRK.Bx",
+   "rank": 36,
+   "public_usd": 1636596.45,
+   "defi_usd": 64805.08,
+   "defi_pct": 3.9597,
+   "pct": {
+    "DEX pool": 3.9597,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 6.9164,
+    "Exchange": 29.2938,
+    "Individual wallets": 59.8301
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 3.9597
+    }
+   ]
+  },
+  {
+   "symbol": "FLBLx",
+   "rank": 37,
+   "public_usd": 1490136.71,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0,
+    "Exchange": 0.0881,
+    "Individual wallets": 99.9119
+   },
+   "venues": []
+  },
+  {
+   "symbol": "NBISx",
+   "rank": 38,
+   "public_usd": 1478990.55,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.005,
+    "Exchange": 32.8439,
+    "Individual wallets": 67.1511
+   },
+   "venues": []
+  },
+  {
+   "symbol": "SLVx",
+   "rank": 39,
+   "public_usd": 1471087.31,
+   "defi_usd": 20.89,
+   "defi_pct": 0.0014,
+   "pct": {
+    "DEX pool": 0.0014,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.2868,
+    "Exchange": 75.2544,
+    "Individual wallets": 24.4573
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0014
+    }
+   ]
+  },
+  {
+   "symbol": "VTIx",
+   "rank": 40,
+   "public_usd": 1420548.62,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.1228,
+    "Exchange": 71.5513,
+    "Individual wallets": 28.3259
+   },
+   "venues": []
+  },
+  {
+   "symbol": "MCDx",
+   "rank": 41,
+   "public_usd": 1259099.77,
+   "defi_usd": 162783.77,
+   "defi_pct": 12.9286,
+   "pct": {
+    "DEX pool": 12.9286,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 15.1649,
+    "Exchange": 35.8723,
+    "Individual wallets": 36.0342
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 8.4152
+    },
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 4.5134
+    }
+   ]
+  },
+  {
+   "symbol": "GMEx",
+   "rank": 42,
+   "public_usd": 1255357.28,
+   "defi_usd": 248651.93,
+   "defi_pct": 19.8073,
+   "pct": {
+    "DEX pool": 19.8073,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 19.1163,
+    "Exchange": 23.6409,
+    "Individual wallets": 37.4355
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 10.5047
+    },
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 9.3025
+    }
+   ]
+  },
+  {
+   "symbol": "IRENx",
+   "rank": 43,
+   "public_usd": 1138218.97,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0052,
+    "Exchange": 76.2648,
+    "Individual wallets": 23.7299
+   },
+   "venues": []
+  },
+  {
+   "symbol": "VOOx",
+   "rank": 44,
+   "public_usd": 930481.19,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0036,
+    "Exchange": 82.6638,
+    "Individual wallets": 17.3326
+   },
+   "venues": []
+  },
+  {
+   "symbol": "DELLx",
+   "rank": 45,
+   "public_usd": 929112.43,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.027,
+    "Exchange": 39.3247,
+    "Individual wallets": 60.6483
+   },
+   "venues": []
+  },
+  {
+   "symbol": "KOx",
+   "rank": 46,
+   "public_usd": 886950.98,
+   "defi_usd": 63015.76,
+   "defi_pct": 7.1048,
+   "pct": {
+    "DEX pool": 7.1048,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 4.2923,
+    "Exchange": 49.6181,
+    "Individual wallets": 38.9849
+   },
+   "venues": [
+    {
+     "venue": "Raydium CLMM",
+     "category": "DEX pool",
+     "pct": 4.4846
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 2.6202
+    }
+   ]
+  },
+  {
+   "symbol": "ASMLx",
+   "rank": 47,
+   "public_usd": 826069.29,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0595,
+    "Exchange": 50.4271,
+    "Individual wallets": 49.5134
+   },
+   "venues": []
+  },
+  {
+   "symbol": "BEx",
+   "rank": 48,
+   "public_usd": 752486.91,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0162,
+    "Exchange": 64.1109,
+    "Individual wallets": 35.873
+   },
+   "venues": []
+  },
+  {
+   "symbol": "XIAOx",
+   "rank": 49,
+   "public_usd": 743347.54,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.1451,
+    "Exchange": 19.412,
+    "Individual wallets": 80.4429
+   },
+   "venues": []
+  },
+  {
+   "symbol": "LLYx",
+   "rank": 50,
+   "public_usd": 735372.12,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.4863,
+    "Exchange": 50.1275,
+    "Individual wallets": 49.3862
+   },
+   "venues": []
+  },
+  {
+   "symbol": "ARMx",
+   "rank": 51,
+   "public_usd": 726310.83,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0069,
+    "Exchange": 32.3189,
+    "Individual wallets": 67.6742
+   },
+   "venues": []
+  },
+  {
+   "symbol": "CRWVx",
+   "rank": 52,
+   "public_usd": 723892.4,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0066,
+    "Exchange": 60.3731,
+    "Individual wallets": 39.6204
+   },
+   "venues": []
+  },
+  {
+   "symbol": "CRWDx",
+   "rank": 53,
+   "public_usd": 687153.98,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0571,
+    "Exchange": 52.9779,
+    "Individual wallets": 46.965
+   },
+   "venues": []
+  },
+  {
+   "symbol": "APPx",
+   "rank": 54,
+   "public_usd": 677807.48,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0164,
+    "Exchange": 51.1417,
+    "Individual wallets": 48.8419
+   },
+   "venues": []
+  },
+  {
+   "symbol": "TBLLx",
+   "rank": 55,
+   "public_usd": 648964.57,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0132,
+    "Exchange": 7.1316,
+    "Individual wallets": 92.8552
+   },
+   "venues": []
+  },
+  {
+   "symbol": "COHRx",
+   "rank": 56,
+   "public_usd": 588683.74,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.002,
+    "Exchange": 80.0668,
+    "Individual wallets": 19.9313
+   },
+   "venues": []
+  },
+  {
+   "symbol": "SMHx",
+   "rank": 57,
+   "public_usd": 561926.97,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0051,
+    "Exchange": 63.2886,
+    "Individual wallets": 36.7062
+   },
+   "venues": []
+  },
+  {
+   "symbol": "CBRSx",
+   "rank": 58,
+   "public_usd": 555066.04,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.005,
+    "Exchange": 41.608,
+    "Individual wallets": 58.387
+   },
+   "venues": []
+  },
+  {
+   "symbol": "KORUx",
+   "rank": 59,
+   "public_usd": 550650.37,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0,
+    "Exchange": 76.7047,
+    "Individual wallets": 23.2953
+   },
+   "venues": []
+  },
+  {
+   "symbol": "USARx",
+   "rank": 60,
+   "public_usd": 548883.09,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0482,
+    "Exchange": 67.9589,
+    "Individual wallets": 31.9929
+   },
+   "venues": []
+  },
+  {
+   "symbol": "TTWOx",
+   "rank": 61,
+   "public_usd": 518050.82,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.1061,
+    "Exchange": 64.6051,
+    "Individual wallets": 35.2888
+   },
+   "venues": []
+  },
+  {
+   "symbol": "RKLBx",
+   "rank": 62,
+   "public_usd": 507889.78,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0082,
+    "Exchange": 49.6713,
+    "Individual wallets": 50.3205
+   },
+   "venues": []
+  },
+  {
+   "symbol": "SMCIx",
+   "rank": 63,
+   "public_usd": 493906.8,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0034,
+    "Exchange": 65.9485,
+    "Individual wallets": 34.0481
+   },
+   "venues": []
+  },
+  {
+   "symbol": "BSPx",
+   "rank": 64,
+   "public_usd": 492546.22,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0168,
+    "Exchange": 60.9966,
+    "Individual wallets": 38.9866
+   },
+   "venues": []
+  },
+  {
+   "symbol": "GEVx",
+   "rank": 65,
+   "public_usd": 481869.63,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.112,
+    "Exchange": 48.6666,
+    "Individual wallets": 51.2214
+   },
+   "venues": []
+  },
+  {
+   "symbol": "XOMx",
+   "rank": 66,
+   "public_usd": 455980.17,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 2.7989,
+    "Exchange": 41.0222,
+    "Individual wallets": 56.1789
+   },
+   "venues": []
+  },
+  {
+   "symbol": "MARAx",
+   "rank": 67,
+   "public_usd": 453541.18,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0019,
+    "Exchange": 74.6253,
+    "Individual wallets": 25.3728
+   },
+   "venues": []
+  },
+  {
+   "symbol": "CSCOx",
+   "rank": 68,
+   "public_usd": 435121.63,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0254,
+    "Exchange": 38.0281,
+    "Individual wallets": 61.9465
+   },
+   "venues": []
+  },
+  {
+   "symbol": "ASTSx",
+   "rank": 69,
+   "public_usd": 420850.62,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0395,
+    "Exchange": 63.6964,
+    "Individual wallets": 36.2641
+   },
+   "venues": []
+  },
+  {
+   "symbol": "DFDVx",
+   "rank": 70,
+   "public_usd": 416723.97,
+   "defi_usd": 4964.29,
+   "defi_pct": 1.1913,
+   "pct": {
+    "DEX pool": 1.1913,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 8.233,
+    "Exchange": 22.1559,
+    "Individual wallets": 68.4198
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 1.1913
+    }
+   ]
+  },
+  {
+   "symbol": "NVOx",
+   "rank": 71,
+   "public_usd": 415676.92,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.8495,
+    "Exchange": 57.5254,
+    "Individual wallets": 41.6251
+   },
+   "venues": []
+  },
+  {
+   "symbol": "VTx",
+   "rank": 72,
+   "public_usd": 404032.98,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0827,
+    "Exchange": 65.8017,
+    "Individual wallets": 34.1156
+   },
+   "venues": []
+  },
+  {
+   "symbol": "IBMx",
+   "rank": 73,
+   "public_usd": 402560.21,
+   "defi_usd": 0.2,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.347,
+    "Exchange": 44.3333,
+    "Individual wallets": 55.3196
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0
+    }
+   ]
+  },
+  {
+   "symbol": "UNHx",
+   "rank": 74,
+   "public_usd": 390752.62,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 1.956,
+    "Exchange": 54.2599,
+    "Individual wallets": 43.784
+   },
+   "venues": []
+  },
+  {
+   "symbol": "JNJx",
+   "rank": 75,
+   "public_usd": 380616.91,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0325,
+    "Exchange": 57.9257,
+    "Individual wallets": 42.0418
+   },
+   "venues": []
+  },
+  {
+   "symbol": "JPMx",
+   "rank": 76,
+   "public_usd": 378521.83,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.493,
+    "Exchange": 53.6488,
+    "Individual wallets": 45.8582
+   },
+   "venues": []
+  },
+  {
+   "symbol": "SQQQx",
+   "rank": 77,
+   "public_usd": 374151.75,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0087,
+    "Exchange": 81.3048,
+    "Individual wallets": 18.6865
+   },
+   "venues": []
+  },
+  {
+   "symbol": "VRTx",
+   "rank": 78,
+   "public_usd": 362164.93,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.022,
+    "Exchange": 58.4164,
+    "Individual wallets": 41.5616
+   },
+   "venues": []
+  },
+  {
+   "symbol": "JMKEx",
+   "rank": 79,
+   "public_usd": 359384.74,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0104,
+    "Exchange": 99.966,
+    "Individual wallets": 0.0236
+   },
+   "venues": []
+  },
+  {
+   "symbol": "XLEx",
+   "rank": 80,
+   "public_usd": 354238.66,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0485,
+    "Exchange": 29.8067,
+    "Individual wallets": 70.1448
+   },
+   "venues": []
+  },
+  {
+   "symbol": "WDCx",
+   "rank": 81,
+   "public_usd": 353840.86,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0,
+    "Exchange": 37.3889,
+    "Individual wallets": 62.6111
+   },
+   "venues": []
+  },
+  {
+   "symbol": "Vx",
+   "rank": 82,
+   "public_usd": 343117.78,
+   "defi_usd": 156.22,
+   "defi_pct": 0.0455,
+   "pct": {
+    "DEX pool": 0.0455,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.4746,
+    "Exchange": 48.4677,
+    "Individual wallets": 51.0122
+   },
+   "venues": [
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 0.0455
+    }
+   ]
+  },
+  {
+   "symbol": "CVXx",
+   "rank": 83,
+   "public_usd": 339319.45,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.2943,
+    "Exchange": 45.0622,
+    "Individual wallets": 54.6435
+   },
+   "venues": []
+  },
+  {
+   "symbol": "CHADx",
+   "rank": 84,
+   "public_usd": 332063.54,
+   "defi_usd": 132293.04,
+   "defi_pct": 39.8397,
+   "pct": {
+    "DEX pool": 39.8397,
+    "Lending": 0.0,
+    "Other DeFi": 56.1361,
+    "Unnamed program address": 0.8486,
+    "Exchange": 0.0024,
+    "Individual wallets": 3.1732
+   },
+   "venues": [
+    {
+     "venue": "Orca Whirlpools",
+     "category": "DEX pool",
+     "pct": 38.6544
+    },
+    {
+     "venue": "Raydium pools (vault authority #2)",
+     "category": "DEX pool",
+     "pct": 1.1852
+    }
+   ]
+  },
+  {
+   "symbol": "MRNAx",
+   "rank": 85,
+   "public_usd": 312210.64,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0557,
+    "Exchange": 25.9291,
+    "Individual wallets": 74.0152
+   },
+   "venues": []
+  },
+  {
+   "symbol": "PGx",
+   "rank": 86,
+   "public_usd": 305980.4,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.1992,
+    "Exchange": 79.1489,
+    "Individual wallets": 20.6519
+   },
+   "venues": []
+  },
+  {
+   "symbol": "JPSTx",
+   "rank": 87,
+   "public_usd": 299943.8,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0,
+    "Exchange": 1.6983,
+    "Individual wallets": 98.3017
+   },
+   "venues": []
+  },
+  {
+   "symbol": "GSx",
+   "rank": 88,
+   "public_usd": 297912.2,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.2232,
+    "Exchange": 41.7364,
+    "Individual wallets": 58.0404
+   },
+   "venues": []
+  },
+  {
+   "symbol": "CRMx",
+   "rank": 89,
+   "public_usd": 290253.8,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0649,
+    "Exchange": 42.9885,
+    "Individual wallets": 56.9466
+   },
+   "venues": []
+  },
+  {
+   "symbol": "VCXx",
+   "rank": 90,
+   "public_usd": 277865.85,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0107,
+    "Exchange": 62.1825,
+    "Individual wallets": 37.8069
+   },
+   "venues": []
+  },
+  {
+   "symbol": "LRCXx",
+   "rank": 91,
+   "public_usd": 276174.91,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0217,
+    "Exchange": 63.6642,
+    "Individual wallets": 36.3141
+   },
+   "venues": []
+  },
+  {
+   "symbol": "ONDSx",
+   "rank": 92,
+   "public_usd": 275695.15,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0346,
+    "Exchange": 44.2561,
+    "Individual wallets": 55.7094
+   },
+   "venues": []
+  },
+  {
+   "symbol": "IEMGx",
+   "rank": 93,
+   "public_usd": 267691.74,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0303,
+    "Exchange": 59.4932,
+    "Individual wallets": 40.4764
+   },
+   "venues": []
+  },
+  {
+   "symbol": "COPXx",
+   "rank": 94,
+   "public_usd": 265865.56,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0053,
+    "Exchange": 58.9932,
+    "Individual wallets": 41.0016
+   },
+   "venues": []
+  },
+  {
+   "symbol": "ADBEx",
+   "rank": 95,
+   "public_usd": 264931.74,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0372,
+    "Exchange": 46.5011,
+    "Individual wallets": 53.4617
+   },
+   "venues": []
+  },
+  {
+   "symbol": "ABBVx",
+   "rank": 96,
+   "public_usd": 260959.88,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0607,
+    "Exchange": 37.0434,
+    "Individual wallets": 62.8959
+   },
+   "venues": []
+  },
+  {
+   "symbol": "SOXXx",
+   "rank": 97,
+   "public_usd": 260071.77,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0,
+    "Exchange": 58.586,
+    "Individual wallets": 41.414
+   },
+   "venues": []
+  },
+  {
+   "symbol": "IWMx",
+   "rank": 98,
+   "public_usd": 259296.65,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.0298,
+    "Exchange": 28.4288,
+    "Individual wallets": 71.5414
+   },
+   "venues": []
+  },
+  {
+   "symbol": "PFEx",
+   "rank": 99,
+   "public_usd": 258351.55,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 0.4393,
+    "Exchange": 42.4959,
+    "Individual wallets": 57.0648
+   },
+   "venues": []
+  },
+  {
+   "symbol": "PEPx",
+   "rank": 100,
+   "public_usd": 251752.4,
+   "defi_usd": 0.0,
+   "defi_pct": 0.0,
+   "pct": {
+    "DEX pool": 0.0,
+    "Lending": 0.0,
+    "Other DeFi": 0.0,
+    "Unnamed program address": 3.7191,
+    "Exchange": 43.3482,
+    "Individual wallets": 52.9327
+   },
+   "venues": []
+  }
+ ]
+}

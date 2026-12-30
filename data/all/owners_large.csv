@@ -1,0 +1,76 @@
+owner_rank,owner_id,owner,address_type,account_owned_by_program,usd,pct_of_public_value_B,tokens_held,category,venue,source,label_status
+1,26f245e11f06,,wallet (has key),11111111111111111111111111111111,400381365.38,67.0108,100,Shared wallet,,rule: holds part of >= 90% of listed tokens,rule
+2,b07369947abc,6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF,wallet (has key),11111111111111111111111111111111,96591932.12,16.1663,99,Exchange,Kraken,https://solscan.io/account/6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF,named
+3,0cc151b13693,41Mjig92SfveWPKkqis78hF3a75cpe96n1uuVuMAdkJF,wallet (has key),11111111111111111111111111111111,40098145.46,6.7111,96,Exchange,Kraken,https://solscan.io/account/41Mjig92SfveWPKkqis78hF3a75cpe96n1uuVuMAdkJF,named
+4,bf6cba3afe20,CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG,wallet (has key),11111111111111111111111111111111,36498359.62,6.1086,55,Exchange,OKX,https://solscan.io/account/CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG,named
+5,6f8f49c69369,,wallet (has key),11111111111111111111111111111111,30476540.54,5.1008,25,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+6,648679b1acda,,wallet (has key),11111111111111111111111111111111,28550069.27,4.7784,7,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+7,7a68826b98f3,,wallet (has key),11111111111111111111111111111111,23480620.31,3.9299,94,Individual wallets,,,"checked: Wallet; no public name and no tag on Solscan; first funded by a wallet Solscan names ""Kraken: Cold Wallet"" (not enough to label it)"
+8,672670d31e69,2Z7zhqp1eddmHNmEqexftST6DFPWmoL4QqfgiG5uJMJx,program address (no key),,19487575.01,3.2616,10,Lending,Kamino Lend (xStocks market),https://solscan.io/account/2Z7zhqp1eddmHNmEqexftST6DFPWmoL4QqfgiG5uJMJx,named
+9,f65bc82bf40f,42brAgAVNzMBP7aaktPvAmBSPEkehnFQejiZc53EpJFd,wallet (has key),11111111111111111111111111111111,13915925.39,2.3291,5,Exchange,Bybit,https://solscan.io/account/42brAgAVNzMBP7aaktPvAmBSPEkehnFQejiZc53EpJFd,named
+10,ce1654e006f0,7ANWqbfHRqRr4Y7KgZguXJXoPk3HFoWLqq6ET8e9HRmb,wallet (has key),11111111111111111111111111111111,13642876.71,2.2834,51,Individual wallets,Fireblocks custody (institution not public),https://solscan.io/account/7ANWqbfHRqRr4Y7KgZguXJXoPk3HFoWLqq6ET8e9HRmb,named
+11,9137df327e15,CLNEVwuSAiGsvPtE74yLhda4beNfd8qfZXVKkUcAJZDL,wallet (has key),11111111111111111111111111111111,12980871.27,2.1726,20,Exchange,Gate,https://solscan.io/account/CLNEVwuSAiGsvPtE74yLhda4beNfd8qfZXVKkUcAJZDL,named
+12,3f39b43d61d4,,wallet (has key),11111111111111111111111111111111,12462130.22,2.0858,77,Individual wallets,,,"checked: Wallet; no public name and no tag on Solscan; first funded by a wallet Solscan names ""Kraken Hot Wallet"" (not enough to label it)"
+13,c7f83b0945d2,7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z,program address (no key),jupeiUmn818Jg1ekPURTpr4mFo29p46vygyykFJ3wZC,11912473.74,1.9938,4,Lending,Jupiter Lend,https://solscan.io/account/7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z,named
+14,c9926542ecca,3LzmBquLMap6ak2ofyeDbH99VhJ84k336RJzkLBwq3b1,wallet (has key),11111111111111111111111111111111,10949913.21,1.8327,16,Exchange,OKX,https://solscan.io/account/3LzmBquLMap6ak2ofyeDbH99VhJ84k336RJzkLBwq3b1,named
+15,e5e8a33541c5,AsHikgtKzo6wAmXxsQpp5KmkAy8hUChUH6xZQAYNrvEJ,wallet (has key),11111111111111111111111111111111,10363184.74,1.7345,88,Exchange,Kraken,https://solscan.io/account/AsHikgtKzo6wAmXxsQpp5KmkAy8hUChUH6xZQAYNrvEJ,named
+16,34fc798435e1,FTmExFvqBTvVasMJZdh5ZTcJxr7MRQcR43LqUD6vbbPB,program address (no key),,9488146.91,1.588,3,Lending,Kamino Lend (Sentora xStocks market),https://solscan.io/account/FTmExFvqBTvVasMJZdh5ZTcJxr7MRQcR43LqUD6vbbPB,named
+17,2ecac7cef9ab,AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2,wallet (has key),11111111111111111111111111111111,8168738.56,1.3672,11,Exchange,Bybit,https://solscan.io/account/AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2,named
+18,7117a9edc301,44P5Ct5JkPz76Rs2K6juC65zXMpFRDrHatxcASJ4Dyra,wallet (has key),11111111111111111111111111111111,6140039.83,1.0276,33,Individual wallets,Wintermute (market maker),https://solscan.io/account/44P5Ct5JkPz76Rs2K6juC65zXMpFRDrHatxcASJ4Dyra,named
+19,151d36bf27cc,8wM44Ryv9DFCSfkgUnPEPgnsc53arT4cnmXL6LnnC4UW,wallet (has key),11111111111111111111111111111111,4826658.95,0.8078,81,Exchange,OKX,https://solscan.io/account/8wM44Ryv9DFCSfkgUnPEPgnsc53arT4cnmXL6LnnC4UW,named
+20,4dca247d64e1,,wallet (has key),11111111111111111111111111111111,3713022.76,0.6214,28,Individual wallets,,,"checked: Wallet; no public name and no tag on Solscan; first funded by a wallet Solscan names ""Gate Hot Wallet"" (not enough to label it)"
+21,471d3e3f136c,C68a6RCGLiPskbPYtAcsCjhG8tfTWYcoB4JjCrXFdqyo,wallet (has key),11111111111111111111111111111111,3365750.35,0.5633,81,Exchange,OKX,https://solscan.io/account/C68a6RCGLiPskbPYtAcsCjhG8tfTWYcoB4JjCrXFdqyo,named
+22,a1652845d155,,wallet (has key),11111111111111111111111111111111,3134031.14,0.5245,3,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+23,45540278fc9c,,wallet (has key),11111111111111111111111111111111,2959762.81,0.4954,5,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+24,2fd566fbdfa8,,wallet (has key),11111111111111111111111111111111,2625998.37,0.4395,2,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+25,433f65eadb35,GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL,program address (no key),11111111111111111111111111111111,2345566.94,0.3926,33,DEX pool,Raydium pools (vault authority #2),https://solscan.io/account/GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL,named
+26,eeb8167a7599,,wallet (has key),11111111111111111111111111111111,2040854.54,0.3416,1,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+27,2127117ac1ce,,wallet (has key),11111111111111111111111111111111,2028357.33,0.3395,3,Individual wallets,,,"checked: Wallet; Solscan shows only an automatic Pump.fun user name, no exchange or protocol tag"
+28,4b23fdd0536c,,wallet (has key),11111111111111111111111111111111,1933226.06,0.3236,1,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+29,f23234dcdae3,,wallet (has key),11111111111111111111111111111111,1606910.58,0.2689,2,Individual wallets,,,checked: Wallet; no public name and no exchange or protocol tag on Solscan
+30,95cda4cbeabe,49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6,program address (no key),CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK,1586434.04,0.2655,1,DEX pool,Raydium CLMM,https://solscan.io/account/49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6,named
+31,0856d0f5ad7e,,wallet (has key),11111111111111111111111111111111,1572429.03,0.2632,1,Individual wallets,,,UNLABELLED
+32,8a59f61ef7b8,,wallet (has key),11111111111111111111111111111111,1568344.12,0.2625,1,Individual wallets,,,UNLABELLED
+33,092d182320e7,,wallet (has key),11111111111111111111111111111111,1484656.74,0.2485,4,Individual wallets,,,UNLABELLED
+34,4a2938dee0ed,,wallet (has key),11111111111111111111111111111111,1335665.25,0.2235,1,Individual wallets,,,UNLABELLED
+35,11b4b290f9c2,,wallet (has key),11111111111111111111111111111111,1308078.36,0.2189,27,Individual wallets,,,UNLABELLED
+36,95dd3cef099c,,wallet (has key),not fetched,1233494.42,0.2064,23,Individual wallets,,,UNLABELLED
+37,d1c3dc5f8752,,wallet (has key),11111111111111111111111111111111,1232084.52,0.2062,11,Individual wallets,,,UNLABELLED
+38,65d2de9f66f4,GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV,program address (no key),CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK,1204588.98,0.2016,1,DEX pool,Raydium CLMM,"account owned by program CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK; Owner of the Raydium CLMM pool accounts already named in labels.csv (e.g. TSLAx-USDC, GOOGLx-USDC), Solscan names ""Raydium (… ) Market""",named
+39,3abb4dc04fe2,,wallet (has key),11111111111111111111111111111111,1199205.12,0.2007,2,Individual wallets,,,UNLABELLED
+40,45f1f347d30c,8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF,program address (no key),CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK,1193569.25,0.1998,1,DEX pool,Raydium CLMM,https://solscan.io/account/8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF,named
+41,a79925e5648b,,wallet (has key),11111111111111111111111111111111,1186836.3,0.1986,1,Individual wallets,,,UNLABELLED
+42,9d42813b09b0,,wallet (has key),11111111111111111111111111111111,1172709.55,0.1963,1,Individual wallets,,,UNLABELLED
+43,617f6ec302d5,,wallet (has key),11111111111111111111111111111111,1168194.54,0.1955,8,Individual wallets,,,UNLABELLED
+44,46eb9024ff0f,,wallet (has key),11111111111111111111111111111111,1150839.49,0.1926,1,Individual wallets,,,UNLABELLED
+45,0ce5adfe3253,GMjGLWzvK75LPetrgAmdeXnvxc4fUuQPwJxeQqTDU1aG,program address (no key),CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK,1145705.75,0.1918,1,DEX pool,Raydium CLMM,"account owned by program CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK; Owner of the Raydium CLMM pool accounts already named in labels.csv (e.g. TSLAx-USDC, GOOGLx-USDC), Solscan names ""Raydium (… ) Market""",named
+46,bef7244baef8,,wallet (has key),not fetched,1070402.62,0.1792,67,Individual wallets,,,UNLABELLED
+47,af8254ec642f,,wallet (has key),not fetched,1061831.7,0.1777,88,Individual wallets,,,UNLABELLED
+48,5989140561e1,,wallet (has key),11111111111111111111111111111111,1039398.02,0.174,1,Individual wallets,,,UNLABELLED
+49,698cd3c343e6,,wallet (has key),11111111111111111111111111111111,1030451.21,0.1725,15,Individual wallets,,,UNLABELLED
+50,2d7190e510dd,9jfusCwF9WTU5QQdqGJSyCp51qsWeLMCo6RHSs7wK3dL,program address (no key),XP1BRLn8eCYSygrd8er5P4GKdzqKbC3DLoSsS5UYVZy,1010873.13,0.1692,1,Other DeFi,Exponent,"account owned by program XP1BRLn8eCYSygrd8er5P4GKdzqKbC3DLoSsS5UYVZy; Solscan public name ""Exponent Generic Standard Program"", tags Exponent.finance, DeFi (yield protocol, not a DEX or lending market; checked 30 Dec)",named
+51,002f16529f91,,wallet (has key),11111111111111111111111111111111,1008916.04,0.1689,1,Individual wallets,,,UNLABELLED
+52,a3c0d50dc6e6,,wallet (has key),11111111111111111111111111111111,992829.93,0.1662,2,Individual wallets,,,UNLABELLED
+53,0ab9e13649c1,,wallet (has key),11111111111111111111111111111111,977965.35,0.1637,1,Individual wallets,,,UNLABELLED
+54,e7d696f9b328,B8YAwjGYk6qidWzGBXMAxP7nYfG8g74EZ3Y4gFSsobRw,program address (no key),CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK,933376.51,0.1562,1,DEX pool,Raydium CLMM,https://solscan.io/account/B8YAwjGYk6qidWzGBXMAxP7nYfG8g74EZ3Y4gFSsobRw,named
+55,42cbea85084b,6truu3rZuiB9rKQg4VYC3Dt3QwV7DgwGqXrYUcrvnDDE,program address (no key),CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK,862374.34,0.1443,1,DEX pool,Raydium CLMM,https://solscan.io/account/6truu3rZuiB9rKQg4VYC3Dt3QwV7DgwGqXrYUcrvnDDE,named
+56,bb6ac6eb2903,,wallet (has key),11111111111111111111111111111111,842061.23,0.1409,1,Individual wallets,,,UNLABELLED
+57,23d22df73dd5,,wallet (has key),11111111111111111111111111111111,807464.3,0.1351,1,Individual wallets,,,UNLABELLED
+58,cfc6122c7360,,wallet (has key),11111111111111111111111111111111,801231.25,0.1341,1,Individual wallets,,,UNLABELLED
+59,acf2997e8534,,wallet (has key),11111111111111111111111111111111,786616.06,0.1317,25,Individual wallets,,,UNLABELLED
+60,529f280dfd56,,wallet (has key),11111111111111111111111111111111,772372.53,0.1293,3,Individual wallets,,,UNLABELLED
+61,75aa0bced920,,wallet (has key),not fetched,764954.78,0.128,9,Individual wallets,,,UNLABELLED
+62,5667ce0b6d09,,wallet (has key),not fetched,711838.23,0.1191,70,Individual wallets,,,UNLABELLED
+63,653207fd29fb,,wallet (has key),not fetched,709315.76,0.1187,3,Individual wallets,,,UNLABELLED
+64,b61978a1bda2,,wallet (has key),11111111111111111111111111111111,687909.55,0.1151,3,Individual wallets,,,UNLABELLED
+65,509141e356ed,,wallet (has key),not fetched,671963.0,0.1125,4,Individual wallets,,,UNLABELLED
+66,4051bb33c7e6,,wallet (has key),11111111111111111111111111111111,671181.66,0.1123,1,Individual wallets,,,UNLABELLED
+67,a481df1976c6,,wallet (has key),11111111111111111111111111111111,657321.11,0.11,5,Individual wallets,,,UNLABELLED
+68,b0b456efe5d9,,wallet (has key),not fetched,645804.87,0.1081,71,Individual wallets,,,UNLABELLED
+69,b582f9ee5796,,wallet (has key),11111111111111111111111111111111,637996.6,0.1068,1,Individual wallets,,,UNLABELLED
+70,48ffaa588f3b,,wallet (has key),not fetched,623724.64,0.1044,7,Individual wallets,,,UNLABELLED
+71,b1dce27d01bb,,wallet (has key),11111111111111111111111111111111,622080.87,0.1041,3,Individual wallets,,,UNLABELLED
+72,00749fb9704b,,wallet (has key),not fetched,619312.02,0.1037,5,Individual wallets,,,UNLABELLED
+73,8681b2582ec4,,wallet (has key),11111111111111111111111111111111,611841.43,0.1024,1,Individual wallets,,,UNLABELLED
+74,078e1600c7fb,,wallet (has key),11111111111111111111111111111111,610495.58,0.1022,3,Individual wallets,,,UNLABELLED
+75,d8dd034a05b0,,wallet (has key),not fetched,598642.67,0.1002,5,Individual wallets,,,UNLABELLED

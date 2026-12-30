@@ -88,6 +88,20 @@
    "first_seq": 69,
    "finished_utc": "2026-12-30T13:55:55.756685Z",
    "last_seq": 71
+  },
+  {
+   "started_utc": "2026-12-30T19:21:48.521132Z",
+   "reason": "Holder lists for every xStocks token on Solana, to measure DeFi use across all xStocks, not only the 5 analysed (Federica's review, 30 Dec)",
+   "first_seq": 72,
+   "finished_utc": "2026-12-30T19:50:28.652996Z",
+   "last_seq": 4634
+  },
+  {
+   "started_utc": "2026-12-30T20:08:28.974692Z",
+   "reason": "Owning program of the 106 unnamed program addresses worth >= 25k USD across all xStocks, to classify them by program (Federica's review, 30 Dec)",
+   "first_seq": 4635,
+   "finished_utc": "2026-12-30T20:08:29.595730Z",
+   "last_seq": 4636
   }
  ],
  "tokens": [
@@ -106,16 +120,16 @@
     "DEX pool": 1.8457,
     "Lending": 5.6169,
     "Unnamed program address": 2.1069,
-    "Exchange": 21.3682,
+    "Exchange": 21.7472,
     "Issuer": 14.6381,
-    "Individual wallets": 54.4243
+    "Individual wallets": 54.0453
    },
    "pct_of_circulating": {
     "DEX pool": 2.1622,
     "Lending": 6.5801,
     "Unnamed program address": 2.4681,
-    "Exchange": 25.0324,
-    "Individual wallets": 63.7572
+    "Exchange": 25.4765,
+    "Individual wallets": 63.3131
    },
    "defi_pct_of_circulating": 8.7422,
    "defi_venue_count": 5,
@@ -137,8 +151,8 @@
     {
      "venue": "OKX",
      "category": "Exchange",
-     "pct_of_supply": 7.4403,
-     "pct_of_circulating": 8.7161
+     "pct_of_supply": 7.8193,
+     "pct_of_circulating": 9.1602
     },
     {
      "venue": "Bybit",
@@ -211,16 +225,16 @@
     "DEX pool": 2.2877,
     "Lending": 22.8636,
     "Unnamed program address": 2.377,
-    "Exchange": 10.9277,
+    "Exchange": 11.0493,
     "Issuer": 20.1102,
-    "Individual wallets": 41.4338
+    "Individual wallets": 41.3122
    },
    "pct_of_circulating": {
     "DEX pool": 2.8635,
     "Lending": 28.6189,
     "Unnamed program address": 2.9754,
-    "Exchange": 13.6785,
-    "Individual wallets": 51.8637
+    "Exchange": 13.8307,
+    "Individual wallets": 51.7115
    },
    "defi_pct_of_circulating": 31.4825,
    "defi_venue_count": 6,
@@ -290,8 +304,8 @@
     {
      "venue": "OKX",
      "category": "Exchange",
-     "pct_of_supply": 0.4215,
-     "pct_of_circulating": 0.5276
+     "pct_of_supply": 0.5431,
+     "pct_of_circulating": 0.6798
     },
     {
      "venue": "Raydium pools (vault authority #2)",
@@ -316,16 +330,16 @@
     "DEX pool": 1.3931,
     "Lending": 4.0604,
     "Unnamed program address": 1.4477,
-    "Exchange": 13.9469,
+    "Exchange": 14.1509,
     "Issuer": 41.8113,
-    "Individual wallets": 37.3406
+    "Individual wallets": 37.1366
    },
    "pct_of_circulating": {
     "DEX pool": 2.3941,
     "Lending": 6.9781,
     "Unnamed program address": 2.4879,
-    "Exchange": 23.9684,
-    "Individual wallets": 64.1715
+    "Exchange": 24.319,
+    "Individual wallets": 63.821
    },
    "defi_pct_of_circulating": 9.3721,
    "defi_venue_count": 4,
@@ -389,8 +403,8 @@
     {
      "venue": "OKX",
      "category": "Exchange",
-     "pct_of_supply": 0.1249,
-     "pct_of_circulating": 0.2147
+     "pct_of_supply": 0.3289,
+     "pct_of_circulating": 0.5653
     },
     {
      "venue": "Raydium pools (vault authority #2)",
@@ -415,16 +429,16 @@
     "DEX pool": 0.6159,
     "Lending": 0.0,
     "Unnamed program address": 1.2828,
-    "Exchange": 31.0597,
+    "Exchange": 31.1818,
     "Issuer": 34.2804,
-    "Individual wallets": 32.7612
+    "Individual wallets": 32.6391
    },
    "pct_of_circulating": {
     "DEX pool": 0.9372,
     "Lending": 0.0,
     "Unnamed program address": 1.952,
-    "Exchange": 47.261,
-    "Individual wallets": 49.8499
+    "Exchange": 47.4468,
+    "Individual wallets": 49.6641
    },
    "defi_pct_of_circulating": 0.9372,
    "defi_venue_count": 1,
@@ -468,6 +482,12 @@
      "pct_of_circulating": 0.9372
     },
     {
+     "venue": "OKX",
+     "category": "Exchange",
+     "pct_of_supply": 0.1221,
+     "pct_of_circulating": 0.1858
+    },
+    {
      "venue": "Wintermute (market maker)",
      "category": "Individual wallets",
      "pct_of_supply": 0.0103,
@@ -490,16 +510,16 @@
     "DEX pool": 3.2908,
     "Lending": 3.9016,
     "Unnamed program address": 1.6956,
-    "Exchange": 27.645,
+    "Exchange": 28.2557,
     "Issuer": 24.5563,
-    "Individual wallets": 38.9106
+    "Individual wallets": 38.2999
    },
    "pct_of_circulating": {
     "DEX pool": 4.3619,
     "Lending": 5.1716,
     "Unnamed program address": 2.2475,
-    "Exchange": 36.6433,
-    "Individual wallets": 51.5757
+    "Exchange": 37.4528,
+    "Individual wallets": 50.7662
    },
    "defi_pct_of_circulating": 9.5335,
    "defi_venue_count": 4,
@@ -519,16 +539,16 @@
      "pct_of_circulating": 17.4578
     },
     {
+     "venue": "OKX",
+     "category": "Exchange",
+     "pct_of_supply": 6.9664,
+     "pct_of_circulating": 9.234
+    },
+    {
      "venue": "Bybit",
      "category": "Exchange",
      "pct_of_supply": 6.8553,
      "pct_of_circulating": 9.0867
-    },
-    {
-     "venue": "OKX",
-     "category": "Exchange",
-     "pct_of_supply": 6.3557,
-     "pct_of_circulating": 8.4244
     },
     {
      "venue": "Kamino Lend (xStocks market)",
