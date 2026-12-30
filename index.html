@@ -109,6 +109,28 @@
   .vbar .v small { font-weight: 400; color: var(--text-secondary); margin-left: 4px; }
   .sep { border-top: 1px solid var(--grid); margin: 12px 0 10px; }
 
+  .lead { color: var(--text-secondary); margin: -14px 0 22px; font-size: 15px; }
+  .findings { margin: 12px 0 0; padding: 0; list-style: none; }
+  .findings li { margin: 8px 0; padding-left: 30px; position: relative; }
+  .findings li .num, h2 .num { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px;
+    border-radius: 50%; background: var(--text-primary); color: var(--surface-1); font-size: 13px; font-weight: 600; }
+  .findings li .num { position: absolute; left: 0; top: 1px; }
+  .findings a { color: inherit; text-decoration: none; } .findings a:hover strong { text-decoration: underline; }
+  h2.finding { display: flex; gap: 10px; align-items: flex-start; font-size: 19px; margin-top: 40px; }
+  h2.finding .num { flex: none; margin-top: 2px; }
+  .look { margin: 0 0 14px; }
+  .how { font-size: 13px; margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--grid); }
+  .how b { color: var(--text-primary); }
+  .bracket { position: absolute; border: 2px solid var(--text-primary); border-bottom: 0; height: 10px; border-radius: 3px 3px 0 0; }
+  .bracket span { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+    font-size: 13px; font-weight: 600; background: var(--surface-1); padding: 0 4px; }
+  .hl { border-left: 3px solid var(--text-primary); padding-left: 10px; margin-left: -13px; }
+  .hl .hltext { font-size: 13px; font-weight: 600; margin: 0 0 4px; }
+  .faded { opacity: 0.4; }
+  .row.tok { grid-template-columns: 150px 1fr; }
+  .row.tok + .axis, #f2 ~ .card .axis { grid-template-columns: 150px 1fr; }
+  @media (max-width: 600px) { .row.tok, #f2 ~ .card .axis { grid-template-columns: 96px 1fr; } .bracket span { left: 0; transform: none; font-size: 11px; } }
+  .part { color: var(--text-secondary); font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; margin: 44px 0 -24px; }
 </style>
 </head>
 <body class="viz-root">
@@ -116,25 +138,64 @@
   <h1>What do people do with xStocks on Solana?</h1>
   <p class="sub">How much of the xStocks the public holds sits in DeFi (DEX pools and lending), and how concentrated is
     that DeFi use across venues?</p>
+  <p class="lead">Securitize Stocks launched on Solana in October 2026 as a KYC-gated token, while xStocks can move freely
+    into DeFi. What xStocks holders do with their tokens shows how much demand there is to use tokenized stocks in DeFi.</p>
 
   <div class="card answer" id="answer">
-    <p><strong>About a tenth, and in very few places.</strong> Of the <b data-k="public"></b> of xStocks the public holds on
-      Solana, <b data-k="defi"></b> (<b data-k="defipct"></b>) sits in DeFi, two thirds of it in lending markets, usually as
-      collateral to borrow against. Four venues hold <span data-k="top4"></span> of it, and five tokens about three quarters,
-      led by SPYx, the S&amp;P 500 token. The rest stays in wallets (<span data-k="wal"></span>) and on exchanges
-      (<span data-k="cex"></span>).</p>
-    <p><strong>For Securitize</strong>, the demand to use tokenized stocks in DeFi is real but narrow: people want to borrow
-      against a few well-known tokens, an index fund first. For Securitize Stocks, which is KYC-gated, a first step would be
-      one or two permissioned lending markets for an index product, not open trading pools.</p>
+    <p><strong>About a tenth sits in DeFi, in very few places.</strong></p>
+    <ol class="findings">
+      <li><span class="num">1</span><a href="#f1"><strong>A tenth.</strong> Of the <span data-k="public"></span> of xStocks the
+        public holds, <span data-k="defi"></span> (<span data-k="defipct"></span>) is in DeFi, two thirds of it in lending
+        markets. The rest sits in wallets (<span data-k="wal"></span>) and on exchanges (<span data-k="cex"></span>).</a></li>
+      <li><span class="num">2</span><a href="#f2"><strong>A few tokens.</strong> Five tokens hold <span data-k="top5"></span>
+        of that DeFi use, led by SPYx, the S&amp;P 500 token, with <span data-k="spy"></span> of its public supply in DeFi.</a></li>
+      <li><span class="num">3</span><a href="#f3"><strong>A few venues.</strong> Four venues hold <span data-k="top4"></span>
+        of it: three lending markets (Kamino's two and Jupiter Lend) and Raydium's pools.</a></li>
+    </ol>
+    <p style="margin-top:12px"><strong>For Securitize</strong>, the demand to use tokenized stocks in DeFi is real but narrow:
+      people want to borrow against a few well-known tokens, an index fund first. For Securitize Stocks, which is KYC-gated,
+      a first step would be one or two permissioned lending markets for an index product, not open trading pools.</p>
   </div>
 
-  <h2>Why it matters</h2>
-  <div class="card question">
-    Securitize Stocks launched on Solana in October 2026 as a KYC-gated token, while xStocks can move freely into DeFi.
-    What xStocks holders do with their tokens shows how much demand there is to use tokenized stocks in DeFi.
+  <h2 class="finding" id="f1"><span class="num">1</span><span>A tenth of the public's xStocks sits in DeFi, most of it in lending</span></h2>
+  <div class="card">
+    <p class="look">The two bars on the left are DeFi. Almost nine tenths of the public's holdings sit in wallets and on
+      exchanges instead.</p>
+    <div class="cols" id="cols" role="list" aria-label="Share of the public's xStocks by type of holder"></div>
+    <div class="colnames" id="colnames"></div>
+    <p class="muted how"><b>How this was measured:</b> every token account of the 100 tokens, grouped by the type of its owner
+      and added up in US dollars (token amount × xStocks' indicative price, needed only to add different tokens together).
+      Data: <a href="data/all/categories.csv">categories.csv</a>.</p>
   </div>
 
-  <h2>How we got there</h2>
+  <h2 class="finding" id="f2"><span class="num">2</span><span>Five tokens hold <span data-k="top5"></span> of the DeFi use, led by SPYx</span></h2>
+  <div class="card">
+    <p class="look">The five tokens at the top hold most of the DeFi value. For most other tokens, almost everything sits on
+      exchanges and in wallets.</p>
+    <div class="legend" id="legend"></div>
+    <div id="chart" role="list" aria-label="Where the public's holdings of each token sit"></div>
+    <div class="axis"><span></span><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
+    <p class="muted how"><b>How this was measured:</b> the same holdings, one token at a time, for the 10 tokens with the most
+      DeFi value, then the other 90 together. Each bar is 100% of what the public holds in that token; within a token the
+      shares use token amounts, so prices don't change them. Hover a segment for its %.
+      Data: <a href="data/all/tokens.csv">tokens.csv</a>.</p>
+  </div>
+
+  <h2 class="finding" id="f3"><span class="num">3</span><span>Four venues hold <span data-k="top4"></span> of the DeFi use</span></h2>
+  <div class="card">
+    <p class="look">Three lending markets and Raydium's pools hold almost all of it; eight other venues share the rest.</p>
+    <div class="legend"><span><i style="background:var(--c-lend)"></i>Lending market</span><span><i style="background:var(--c-dex)"></i>DEX pool</span></div>
+    <div id="vchart" role="list" aria-label="DeFi venues by share of the xStocks in DeFi"></div>
+    <p class="muted how"><b>How this was measured:</b> every pool and lending-market account holding xStocks, grouped by the
+      protocol program that owns it, as a share of the <span data-k="defi"></span> in DeFi. Kamino's two markets together hold
+      <span data-k="kamino"></span>. "Raydium (second vault authority)" is the Raydium pools whose tokens are held by a second
+      Raydium-owned account. Exponent, a yield protocol (<span data-k="other"></span>), is not counted as DeFi.
+      Data: <a href="data/all/venues.csv">venues.csv</a>, <a href="programs.csv">programs.csv</a>, <a href="labels.csv">labels.csv</a>.</p>
+  </div>
+
+  <p class="part">Supporting material</p>
+
+  <h2>How we measured it</h2>
   <div class="card">
     <ol class="steps">
       <li><strong>Read every holder of every xStocks token on Solana</strong> straight from the chain: all
@@ -151,39 +212,8 @@
         <span data-k="checked"></span> largest wallets with no name were checked by hand on Solscan and stay wallets.
         <span class="src">(<a href="data/all/owners_large.csv">owners_large.csv</a>, <a href="labels.csv">labels.csv</a>,
         <a href="programs.csv">programs.csv</a>, <a href="owner_checks.csv">owner_checks.csv</a>)</span></li>
-      <li><strong>Added up by type of holder</strong> (charts 1 and 2), then split the DeFi part by venue (chart 3).
-        <span class="src">(<a href="data/all/categories.csv">categories.csv</a>,
-        <a href="data/all/venues.csv">venues.csv</a>)</span></li>
+      <li><strong>Added the holdings up</strong> by type of holder (findings 1 and 2) and by venue (finding 3).</li>
     </ol>
-  </div>
-
-  <h2>1. Almost nine tenths of the public's xStocks sit in wallets and on exchanges</h2>
-  <div class="card">
-    <div class="cols" id="cols" role="list" aria-label="Share of the public's xStocks by type of holder"></div>
-    <div class="colnames" id="colnames"></div>
-    <p class="muted note">Each bar is a share of the <span data-k="public"></span> the public holds in the 100 tokens, in US
-      dollars (token amount × xStocks' indicative price, which is only needed to add different tokens together).</p>
-  </div>
-
-  <h2>2. How much goes into DeFi depends on the token, SPYx most of all</h2>
-  <div class="card">
-    <div class="legend" id="legend"></div>
-    <div id="chart" role="list" aria-label="Where the public's holdings of each token sit"></div>
-    <div class="axis"><span></span><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
-    <p class="muted note">The 10 tokens with the most DeFi value (<span data-k="c2share"></span> of it), one by one, then the
-      other 90 together. Each bar is 100% of what the public holds in that token; for a single token this uses token
-      amounts, so prices don't change it. Hover a segment for its %. Every token: <a href="data/all/tokens.csv">tokens.csv</a>.</p>
-  </div>
-
-  <h2>3. Four venues hold <span data-k="top4"></span> of the DeFi use</h2>
-  <div class="card">
-    <div class="legend"><span><i style="background:var(--c-lend)"></i>Lending market</span><span><i style="background:var(--c-dex)"></i>DEX pool</span></div>
-    <div id="vchart" role="list" aria-label="DeFi venues by share of the xStocks in DeFi"></div>
-    <p class="muted note">Share of the <span data-k="defi"></span> in DeFi. Kamino's two markets together hold
-      <span data-k="kamino"></span>. "Raydium (second vault authority)" is the Raydium pools whose tokens are held by a second
-      Raydium-owned account. Exponent, a yield protocol (<span data-k="other"></span>), is not counted as DeFi here.
-      Every venue with its address and source: <a href="data/all/venues.csv">venues.csv</a>,
-      <a href="labels.csv">labels.csv</a>, <a href="programs.csv">programs.csv</a>.</p>
   </div>
 
   <h2>How to read these numbers</h2>
@@ -245,6 +275,7 @@
     publicall: usd(S.all_tokens_public_usd), top100share: fmt(S.top_n_pct_of_all_public_value), thr: usd(S.owner_threshold_usd),
     checked: S.large_owners_checked_by_hand, c2share: Math.round(S.chart2_tokens_pct_of_defi) + "%",
     kamino: fmt(S.kamino_pct_of_defi), other: usd(S.usd["Other DeFi"]), defiA: fmt(S.defi_pct_of_circulating_A),
+    top5: Math.round(S.top5_tokens_pct_of_defi) + "%", spy: fmt(R.chart2.find(t => t.name === "SPYx").defi_pct),
   };
   document.querySelectorAll("[data-k]").forEach(e => e.textContent = K[e.dataset.k]);
   document.getElementById("slots").textContent = S.slot_min.toLocaleString() + "–" + S.slot_max.toLocaleString();
@@ -272,6 +303,18 @@
         <div class="colbar" style="height:${x.pct / MAX * 100}%;background:var(${v})"></div></div>`;
     }).join("") + `</div>`;
   document.getElementById("colnames").innerHTML = CATS.map(([, name]) => `<span>${name.replace("Exchanges", "Ex\u00ADchanges")}</span>`).join("");
+  const br = document.createElement("div");
+  br.className = "bracket";
+  br.innerHTML = `<span>DeFi ${K.defipct} · ${K.defi}</span>`;
+  cols.appendChild(br);
+  function placeBracket() {
+    const c = cols.getBoundingClientRect(), a = cols.querySelectorAll(".col")[0].getBoundingClientRect(),
+      b = cols.querySelectorAll(".col")[1].getBoundingClientRect(), top = cols.querySelector(".col .val").getBoundingClientRect().top;
+    br.style.left = (a.left - c.left) + "px"; br.style.width = (b.right - a.left) + "px";
+    br.style.top = (top - c.top - 18) + "px";
+  }
+  placeBracket();
+  window.addEventListener("resize", placeBracket);
 
   // Chart 2: the 10 tokens with the most DeFi value, then the other 90
   document.getElementById("legend").innerHTML = CATS.map(([, name, v]) => `<span><i style="background:var(${v})"></i>${name}</span>`).join("");
@@ -280,13 +323,15 @@
   const fits = (text, px) => ctx.measureText(text).width + 8 <= px;
   const chart = document.getElementById("chart");
   function draw() {
-    chart.innerHTML = R.chart2.map((t, i) => (i === R.chart2.length - 1 ? '<div class="sep"></div>' : "") + `
-      <div class="row" role="listitem">
-        <div class="name">${t.name}<small>DeFi ${fmt(t.defi_pct)} · ${usd(t.public_usd)}</small></div>
+    const five = R.chart2.slice(0, 5).reduce((x, t) => x + t.defi_usd, 0);
+    chart.innerHTML = R.chart2.map((t, i) => (i === 0 ? `<div class="hl"><p class="hltext">These five: ${usd(five)} in DeFi, ${K.top5} of all of it</p>` : "") +
+      (i === R.chart2.length - 1 ? '<div class="sep"></div>' : "") + `
+      <div class="row tok${i >= 5 ? " faded" : ""}" role="listitem">
+        <div class="name">${t.name}<small>${usd(t.defi_usd)} in DeFi · ${fmt(t.defi_pct)}</small></div>
         <div class="bar">${CATS.filter(([c]) => t.pct[c] > 0).map(([c, name, v, light]) =>
           `<div class="seg${light ? " light" : ""}" tabindex="0" data-t="${t.name}" data-c="${name}" data-p="${t.pct[c]}"
             aria-label="${t.name}, ${name}: ${fmt(t.pct[c])}" style="flex:${t.pct[c]} 1 0;background:var(${v})"></div>`).join("")}</div>
-      </div>`).join("");
+      </div>` + (i === 4 ? "</div>" : "")).join("");
     chart.querySelectorAll(".seg").forEach(s => {
       const label = fmt(+s.dataset.p);
       s.textContent = fits(label, s.getBoundingClientRect().width) ? label : "";
@@ -301,13 +346,14 @@
     "Raydium pools (vault authority #2)": "Raydium (second vault authority)" };
   const top = R.venues[0].pct_of_defi;
   const vchart = document.getElementById("vchart");
-  vchart.innerHTML = R.venues.map(v => {
+  vchart.innerHTML = R.venues.map((v, i) => {
     const name = NAMES[v.venue] || v.venue, lend = v.category === "Lending";
-    return `<div class="row wide" role="listitem"><div style="font-size:14px">${name}</div>
+    return (i === 0 ? `<div class="hl"><p class="hltext">These four: ${K.top4} of the DeFi use</p>` : "") +
+      `<div class="row wide${i >= 4 ? " faded" : ""}" role="listitem"><div style="font-size:14px">${name}</div>
       <div class="vbar"><div class="fill" tabindex="0" data-n="${name}" data-p="${v.pct_of_defi}" data-u="${v.usd}" data-c="${v.category}"
         aria-label="${name}: ${fmt(v.pct_of_defi)} of DeFi, ${usd(v.usd)}"
         style="width:${(v.pct_of_defi / top * 78).toFixed(2)}%;background:var(${lend ? "--c-lend" : "--c-dex"})"></div>
-        <span class="v">${fmt(v.pct_of_defi)}<small>${usd(v.usd)}</small></span></div></div>`;
+        <span class="v">${fmt(v.pct_of_defi)}<small>${usd(v.usd)}</small></span></div></div>` + (i === 3 ? "</div>" : "");
   }).join("");
   vchart.querySelectorAll(".fill").forEach(f => hover(f, `<b>${f.dataset.n}</b>${f.dataset.c}: ${fmt(+f.dataset.p)} of the xStocks in DeFi, ${usd(+f.dataset.u)}` +
     (f.dataset.n.startsWith("Raydium (second") ? "<br>Raydium pools whose tokens are held by a second Raydium-owned account" : "")));

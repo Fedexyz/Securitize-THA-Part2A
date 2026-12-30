@@ -14,9 +14,13 @@ The first pass below analysed 5 tokens and never checked how much of the market 
   a single token's shares still use raw amounts.
 - **Owners named down to 0.1% of public value** ($597k), across all tokens, with pools and lending markets also
   recognised by the program that owns their account (`programs.csv`).
-- **Page.** A short answer under the question, "How we got there" in five steps, then three charts: share by type of
-  holder (all 100 tokens), the 10 tokens with the most DeFi value plus the other 90, and the DeFi venues ranked.
-  No Limits or Conclusion section: the short answer replaces the conclusion.
+- **Page: one argument in three findings.** A short answer under the question, made of three numbered findings (a tenth,
+  a few tokens, a few venues). Each finding has its own section: the finding as the heading, one sentence on what to
+  look at, the chart with the proof marked on it, and how it was measured. Charts: share by type of holder (all 100
+  tokens), the 10 tokens with the most DeFi value plus the other 90, and the DeFi venues ranked. Method, definitions and
+  sources follow as supporting material. No Limits or Conclusion section: the short answer replaces the conclusion.
+  Based on answer-first (Minto), headings that alone tell the story ("horizontal logic", Knaflic) and annotating the
+  proof on the chart (Burn-Murdoch).
 
 The rest of this file is the first pass, kept as it was.
 
