@@ -2,7 +2,7 @@
 
 Part 2A of the Securitize Product Intern take-home: a one-question dashboard built from data read directly from the chain.
 
-**Dashboard:** `index.html` (GitHub Pages link: *added once published*)
+**Dashboard:** https://fedexyz.github.io/Securitize-THA-Part2A/ (the page is `index.html`)
 
 **Question.** What do people do with xStocks on Solana: how much of the circulating supply sits in DeFi (DEX pools and
 lending), and how concentrated is that DeFi use across venues?
