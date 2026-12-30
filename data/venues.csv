@@ -1,0 +1,54 @@
+symbol,venue,category,amount_raw,pct_of_supply,pct_of_circulating
+NVDAx,xStocks issuer wallet,Issuer,11441504599287,14.6381,
+NVDAx,Kraken,Exchange,6546473760628,8.3755,9.8117
+NVDAx,OKX,Exchange,5815497747951,7.4403,8.7161
+NVDAx,Bybit,Exchange,3655797893339,4.6772,5.4792
+NVDAx,Kamino Lend (Sentora xStocks market),Lending,2484867542709,3.1791,3.7243
+NVDAx,Fireblocks custody (institution not public),Individual wallets,1391364045781,1.7801,2.0853
+NVDAx,Kamino Lend (xStocks market),Lending,1226571123901,1.5693,1.8384
+NVDAx,Raydium CLMM pool (NVDAx-USDC),DEX pool,1122125640895,1.4356,1.6818
+NVDAx,Gate,Exchange,684119052814,0.8753,1.0253
+NVDAx,Jupiter Lend,Lending,678836642209,0.8685,1.0174
+NVDAx,Raydium pools (vault authority #2),DEX pool,320512468673,0.4101,0.4804
+NVDAx,Wintermute (market maker),Individual wallets,303703698,0.0004,0.0005
+SPYx,xStocks issuer wallet,Issuer,1915094705010,20.1102,
+SPYx,Jupiter Lend,Lending,1189068780287,12.4863,15.6294
+SPYx,Kraken,Exchange,925901744315,9.7228,12.1702
+SPYx,Kamino Lend (Sentora xStocks market),Lending,533675535844,5.6041,7.0147
+SPYx,Kamino Lend (xStocks market),Lending,454560769970,4.7733,5.9748
+SPYx,Raydium CLMM pool (SPYx-USDC),DEX pool,115853886148,1.2166,1.5228
+SPYx,Fireblocks custody (institution not public),Individual wallets,113263846123,1.1894,1.4888
+SPYx,Wintermute (market maker),Individual wallets,94511350818,0.9925,1.2423
+SPYx,Raydium CLMM pool (SPYx-STONK),DEX pool,79934104469,0.8394,1.0507
+SPYx,Gate,Exchange,74607894399,0.7834,0.9807
+SPYx,OKX,Exchange,40136808522,0.4215,0.5276
+SPYx,Raydium pools (vault authority #2),DEX pool,22067885953,0.2317,0.2901
+TSLAx,xStocks issuer wallet,Issuer,9601244159107,41.8113,
+TSLAx,Kraken,Exchange,2373938548223,10.338,17.7663
+TSLAx,Kamino Lend (xStocks market),Lending,615903247760,2.6821,4.6094
+TSLAx,Bybit,Exchange,516520656255,2.2493,3.8656
+TSLAx,Fireblocks custody (institution not public),Individual wallets,430715740236,1.8757,3.2234
+TSLAx,Jupiter Lend,Lending,316506453289,1.3783,2.3687
+TSLAx,Raydium CLMM pool (TSLAx-USDC),DEX pool,308698999639,1.3443,2.3103
+TSLAx,Gate,Exchange,283512922945,1.2346,2.1218
+TSLAx,Wintermute (market maker),Individual wallets,76652796678,0.3338,0.5737
+TSLAx,OKX,Exchange,28686989235,0.1249,0.2147
+TSLAx,Raydium pools (vault authority #2),DEX pool,11197215199,0.0488,0.0838
+SPCXx,xStocks issuer wallet,Issuer,19195810743634,34.2804,
+SPCXx,Kraken,Exchange,13287826374803,23.7298,36.1076
+SPCXx,Bybit,Exchange,3680410640442,6.5726,10.0009
+SPCXx,Fireblocks custody (institution not public),Individual wallets,1151204223934,2.0559,3.1282
+SPCXx,Gate,Exchange,424093536792,0.7574,1.1524
+SPCXx,Raydium pools (vault authority #2),DEX pool,344880133443,0.6159,0.9372
+SPCXx,Wintermute (market maker),Individual wallets,5771611708,0.0103,0.0157
+GOOGLx,xStocks issuer wallet,Issuer,3938879647921,24.5563,
+GOOGLx,Kraken,Exchange,2112622234722,13.1708,17.4578
+GOOGLx,Bybit,Exchange,1099607030295,6.8553,9.0867
+GOOGLx,OKX,Exchange,1019466349770,6.3557,8.4244
+GOOGLx,Kamino Lend (xStocks market),Lending,625828632431,3.9016,5.1716
+GOOGLx,Raydium CLMM pool (GOOGLx-USDC),DEX pool,325730431904,2.0307,2.6917
+GOOGLx,Gate,Exchange,202612989094,1.2632,1.6743
+GOOGLx,Fireblocks custody (institution not public),Individual wallets,190889131954,1.1901,1.5774
+GOOGLx,Orca Whirlpool (GOOGLx-USDC),DEX pool,179033456361,1.1162,1.4795
+GOOGLx,Wintermute (market maker),Individual wallets,95939238812,0.5981,0.7928
+GOOGLx,Raydium pools (vault authority #2),DEX pool,23085246015,0.1439,0.1908

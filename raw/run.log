@@ -1,0 +1,32 @@
+2026-12-30T13:40:56.586275Z  Snapshot started 2026-12-30T13:40:56.586162Z  RPC=https://api.mainnet-beta.solana.com  API=https://api.xstocks.fi/api/v2/public
+2026-12-30T13:41:05.533727Z  xStocks API: 1554 assets, 1554 Solana mints
+2026-12-30T13:41:05.664110Z  xStocks API: 4 issuer wallets on Solana: S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS, 75kTRu9w6sThZsTCU36pmiQLSvm9feSePTeh8179oHmR, HmMxmEjTbpGqgDsCCmgNfQKCbeH6QcGe1xKn9UXqXFqk, 7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj
+2026-12-30T13:41:10.258262Z  Read 1554 mint accounts
+2026-12-30T13:41:43.588299Z    HTTP 429, retry in 5s
+2026-12-30T13:41:43.675272Z    HTTP 429, retry in 5s
+2026-12-30T13:41:43.675786Z    HTTP 429, retry in 5s
+2026-12-30T13:41:43.690361Z    HTTP 429, retry in 5s
+2026-12-30T13:41:43.742306Z    HTTP 429, retry in 5s
+2026-12-30T13:41:43.960189Z    HTTP 429, retry in 5s
+2026-12-30T13:41:48.676097Z    HTTP 429, retry in 10s
+2026-12-30T13:41:48.767364Z    HTTP 429, retry in 10s
+2026-12-30T13:41:48.769583Z    HTTP 429, retry in 10s
+2026-12-30T13:41:48.896191Z    HTTP 429, retry in 10s
+2026-12-30T13:41:48.902436Z    HTTP 429, retry in 10s
+2026-12-30T13:41:49.131356Z    HTTP 429, retry in 10s
+2026-12-30T13:42:08.687641Z  Prices: 1532 of 1532 tokens with circulating supply
+2026-12-30T13:42:08.688660Z  Shortlist: NVDAx ($94,223,277), SPCXx ($57,144,566), SPYx ($56,630,570), MSTRx ($52,017,822), TSLAx ($51,663,529), CRCLx ($45,097,149), ENHAx ($41,356,838), GOOGLx ($34,657,415), QQQx ($32,845,852), ANTx ($30,969,750)
+2026-12-30T13:42:19.232369Z  NVDAx   slot 487814811  accounts  505559  non-empty  252983  owners  242902  sum of balances = supply: True
+2026-12-30T13:42:25.360724Z  SPCXx   slot 487814869  accounts  162331  non-empty   81492  owners   70930  sum of balances = supply: True
+2026-12-30T13:42:33.239868Z  SPYx    slot 487814898  accounts  260443  non-empty   92501  owners   87492  sum of balances = supply: True
+2026-12-30T13:42:36.871906Z  MSTRx   slot 487814933  accounts   44891  non-empty   18236  owners   17466  sum of balances = supply: True
+2026-12-30T13:42:43.215698Z  TSLAx   slot 487814950  accounts  188800  non-empty   74503  owners   72434  sum of balances = supply: True
+2026-12-30T13:42:47.240363Z  CRCLx   slot 487814982  accounts   59446  non-empty   26092  owners   25719  sum of balances = supply: True
+2026-12-30T13:42:49.719461Z  ENHAx   slot 487815000  accounts      34  non-empty      11  owners      10  sum of balances = supply: True
+2026-12-30T13:42:55.322122Z  GOOGLx  slot 487815012  accounts  152787  non-empty   71055  owners   69113  sum of balances = supply: True
+2026-12-30T13:43:00.867537Z  QQQx    slot 487815037  accounts  117414  non-empty   47432  owners   45329  sum of balances = supply: True
+2026-12-30T13:43:03.646331Z  ANTx    slot 487815063  accounts    5004  non-empty    2704  owners    2693  sum of balances = supply: True
+2026-12-30T13:43:05.807585Z  Snapshot finished. 68 responses saved in raw/, listed in raw/manifest.json
+2026-12-30T13:55:55.288474Z  Top-up started 2026-12-30T13:55:55.288331Z  reason: Correction: the first run read the Scaled UI 'multiplier' field and ignored 'newMultiplier', which was already in effect for 723 mints. With the multiplier in force, ENHAx (reverse split x0.1) leaves the top 10 and JAAAx enters it. This adds JAAAx's holder list; nothing earlier is changed.
+2026-12-30T13:55:55.602703Z  JAAAx   slot 487818638  accounts      33  non-empty      14  owners      13  sum of balances = supply: True
+2026-12-30T13:55:55.756747Z  Top-up finished. Responses 69-71 added

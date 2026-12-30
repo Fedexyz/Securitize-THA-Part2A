@@ -1,0 +1,11 @@
+symbol,mint,rank_by_circulating_value,slot,token_accounts,token_accounts_with_balance,owners_with_balance,owners_excluding_issuer,sum_of_balances_equals_supply,raw_file,kept
+NVDAx,Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh,1,487814811,505559,252983,242902,242900,True,0039_rpc_holders_NVDAx.json.gz,True
+SPCXx,Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8,2,487814869,162331,81492,70930,70929,True,0042_rpc_holders_SPCXx.json.gz,True
+SPYx,XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W,3,487814898,260443,92501,87492,87491,True,0045_rpc_holders_SPYx.json.gz,True
+MSTRx,XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ,4,487814933,44891,18236,17466,17465,True,0048_rpc_holders_MSTRx.json.gz,False
+TSLAx,XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB,5,487814950,188800,74503,72434,72433,True,0051_rpc_holders_TSLAx.json.gz,True
+CRCLx,XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1,6,487814982,59446,26092,25719,25718,True,0054_rpc_holders_CRCLx.json.gz,False
+GOOGLx,XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN,7,487815012,152787,71055,69113,69111,True,0060_rpc_holders_GOOGLx.json.gz,True
+QQQx,Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ,8,487815037,117414,47432,45329,45327,True,0063_rpc_holders_QQQx.json.gz,False
+ANTx,XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL,9,487815063,5004,2704,2693,2692,True,0066_rpc_holders_ANTx.json.gz,False
+JAAAx,XsEYQJtVa51Ww3y28jV1FwheMgmDj8BpxYiCPThcLWW,10,487818638,33,14,13,11,True,0069_rpc_holders_JAAAx.json.gz,False
